@@ -2,13 +2,42 @@
 
 **Research synthesis, rounds 1–96** · From identifying black-box rules to learning from the outcomes of actions · 31 December 2026
 
+Research lead **[baiyaoseshi](https://github.com/baiyaoseshi)** · [AI assistance and research roles](#research-contributions-and-ai-disclosure)
+
 [中文](README.md) · [Paper (PDF)](paper/有限资源下理想物理学习机的可复现能力.pdf) · [Full text](paper/有限资源下理想物理学习机的可复现能力.md) · [Overview of all 96 rounds](docs/notes/理想物理学习机_第01至96轮研究总览.md) · [Reproduction guide](docs/REPRODUCING.md) · [MITNC-1.0](LICENSE)
 
-**Given limited time, energy and access to observations, how often can a machine use past experience to succeed on new tasks?** The paper measures this ability by performance on fresh tasks. In reverse, what minimum observation, memory and work budgets would let the machine meet a specified deadline and error target?
+**A machine can predict a pointer’s position two ticks ahead with perfect accuracy. One tick ahead, its best guess is a coin toss.**
 
-Imagine a machine that must choose left or right. It learns several ticks later whether it chose correctly. If it has forgotten which way it moved, a failure alone cannot tell it which direction was right. Even if the record survives, the next workpiece may arrive before the machine can read the record and revise its command.
+Picture a clock hand starting at 12. It moves a quarter turn per tick, always in the same direction. Clockwise and counterclockwise are equally likely. You can look only once every two ticks.
 
-Across 96 rounds, the project asks **what evidence suffices, whether the machine can act on it in time, and when learning pays for itself**. We account separately for what the designer supplied, what the machine learned from experience and what it actually accomplished. That comparison helps isolate the contribution of learning when prior knowledge, time and energy can all affect performance.
+You see **12, 6, 12, 6**. You know exactly what the next snapshot will show. But did the hand pass 3 or 9 on the way from 12 to 6? No number of snapshots on that schedule will tell you. Take just one of them a tick early and you have the answer. [See the argument in round 95](docs/notes/第95轮_采样间隔与动力生成元的辨识.md).
+
+Change the prediction target or the timing of one observation and the same machine can do something different. That leads to the question behind 96 rounds of research. **Given limited time, energy and access to observations, how often can a machine use past experience to succeed on new tasks?**
+
+## When does intuition hold up?
+
+| Question | As expected | The surprise |
+| --- | --- | --- |
+| Is new evidence worth keeping? | [A machine that accumulates experience](docs/notes/理想学习机82_连续学习的稳定分布与供能极限.md) reaches about **90.37%** long-run accuracy even though each clue is only 80% reliable. | In [a separate one-bit memory model](docs/notes/第96轮_后果反馈与热记忆的更新.md), overwriting a more reliable record with a noisier update **reduces** expected output even before charging for the update time. |
+| Does writing more slowly save work? | When [raising the accuracy of one bit from 50% to 95%](docs/notes/理想学习机71_扩展状态与物理资源的替代关系.md), a little extra time saves work if the bit can switch often enough. | With a cap of 0.90 switches on average, waiting longer gives thermal noise more chances to flip the bit back and forth. The least-work protocol finishes in **3.77** of the 4 time units available. |
+| Does better prediction mean better hindsight? | [Adjusting the write speed after a rollback](docs/notes/理想学习机85_从改写后果中学习更新速度.md) gives **61.37%** prediction accuracy. The fixed-rate policies studied have an upper bound of **59.52%**. | Eight time units later, even with access to the entire machine state, it is harder to tell if an update helped. The minimum error rate rises from **30.61%** in the fixed-rate comparison to **32.59%** with adaptive timing. |
+| Does more calibration improve output? | On the [stochastic rotor](docs/notes/理想物理学习机_第01至96轮研究总览.md), two calibration readings before production raise expected output from **108** good units without learning to **169.13**. | With four readings, the chance of identifying both directions rises from **87.50%** to **95.70%**. Output falls to **161.13** good units because calibration takes up production time. |
+
+These examples use different idealized machines. In each case, we specify what the designer supplied, what the machine learned from experience and how much time and energy it spent learning and acting.
+
+<details>
+<summary><strong>Why does one extra time slot make it worth pausing production to learn? Try the arithmetic.</strong></summary>
+
+On the [two-station machine](docs/notes/第96轮_为未来知识牺牲当下收益.md), playing it safe yields 6 good units per slot but hides the correct direction. A trial yields 5.5 on average. Spend the next slot reading the result and each remaining slot yields 8.
+
+| Slots left | Play it safe throughout | Run one trial and read the result |
+| --- | ---: | ---: |
+| 5 | **5 × 6 = 30** | 5.5 + 3 × 8 = 29.5 |
+| 6 | 6 × 6 = 36 | **5.5 + 4 × 8 = 37.5** |
+
+The trial costs half a unit on average. Reading the result costs another 6 units of forgone production. At 2 extra units per slot, the machine needs at least 4 production slots after the readout to recover that cost.
+
+</details>
 
 ## Research contributions and AI disclosure
 
@@ -47,6 +76,8 @@ In the [two-rate example in Section 6.2](docs/notes/第95轮_采样间隔与动�
 The [minimum net work for a bistable bit](docs/notes/第71轮_时间与跳变的联合最低功.md) illustrates why constraints must be applied together. Raising accuracy from 50% to 95% costs about **0.9252** units of $k_{\mathrm B}T$ with a four-unit time limit alone, **0.9309** with a cap of one expected jump alone and **0.9334** with both limits. Taking the larger of the two separate bounds still underestimates the joint cost.
 
 ### What must the machine remember while it waits for feedback?
+
+Imagine a machine that must choose left or right. It learns several ticks later whether it chose correctly. If it has forgotten which way it moved, a failure alone cannot tell it which direction was right. Even if the record survives, the next workpiece may arrive before the machine can read the record and revise its command.
 
 In [round 89](docs/notes/理想学习机89_延迟追责需要保留多少证据.md), the machine commits to four directions before noisy feedback arrives. Under the specified delays and misalignment, it must correctly retract and correctly retain commands with at least 95% conditional success in each case. This decision requires exactly **16 distinguishable histories**. Four binary digits can encode them. The construction that meets the timing and load requirements uses 12 thermal bits and an external clock. The four-bit logical lower bound alone cannot tell us whether four physical components suffice.
 
