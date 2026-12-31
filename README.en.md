@@ -1,39 +1,88 @@
-# Learning under finite physical resources
+# What can an ideal physical learner achieve with finite resources?
 
-[中文](README.md) · [Paper in Chinese (PDF)](paper/有限资源下理想物理学习机的可复现能力.pdf) · [Derivations](docs/REFERENCES.md) · [Reference outputs](results/) · [MITNC-1.0](LICENSE)
+**Research synthesis, rounds 1–96** · From identifying black-box rules to learning from the outcomes of actions · 31 December 2026
 
-**When should a machine stop gathering evidence and devote the remaining time to production?**
+[中文](README.md) · [Paper (PDF)](paper/有限资源下理想物理学习机的可复现能力.pdf) · [Full text](paper/有限资源下理想物理学习机的可复现能力.md) · [Overview of all 96 rounds](docs/notes/理想物理学习机_第01至96轮研究总览.md) · [Reproduction guide](docs/REPRODUCING.md) · [MITNC-1.0](LICENSE)
 
-This repository accompanies a research manuscript dated 31 December 2026. The paper studies an idealized machine that can transfer what it learned to new workpieces. Calibration, production and feedback all compete for the same station. Even a failed lift consumes the allotted time and energy.
+**Given limited time, energy and access to observations, how often can a machine use past experience to succeed on new tasks?** The paper measures this ability by performance on fresh tasks. In reverse, what minimum observation, memory and work budgets would let the machine meet a specified deadline and error target?
 
-## A worked example
+Imagine a machine that must choose left or right. It learns several ticks later whether it chose correctly. If it has forgotten which way it moved, a failure alone cannot tell it which direction was right. Even if the record survives, the next workpiece may arrive before the machine can read the record and revise its command.
 
-Two unknown signs govern a rotor. In the stochastic model each dynamic workpiece independently reverses direction with probability 1/8. The controller can inspect selected outcomes at the end of a batch. Each of the following policies maximizes expected output under its own update restriction, using production feedback alone.
+Across 96 rounds, the project asks **what evidence suffices, whether the machine can act on it in time, and when learning pays for itself**. We account separately for what the designer supplied, what the machine learned from experience and what it actually accomplished. That comparison helps isolate the contribution of learning when prior knowledge, time and energy can all affect performance.
 
-| Policy | Mean bits read | Both signs correct at the end | Expected good units |
-| --- | ---: | ---: | ---: |
-| One batch of feedback | 6 | 98.3948% | 176.2331 |
-| A second batch only after conflicting evidence | 3.65625 | 97.4976% | **181.3103** |
+## How the research developed
 
-Both policies spend 291 ticks and 507 energy units on every path. The adaptive policy reads one static and two dynamic outcomes first. It requests three additional observations only if the two dynamic outcomes disagree, which happens with probability 7/32. Usually the saved time permits another production batch. The final estimate is slightly less accurate, yet expected output increases by 5.08 units. The accuracy comparison is a supplemental calculation from the archived policy trees.
+| Rounds | Question | Selected finding |
+| --- | --- | --- |
+| 1–23 | When can a learner reproduce the behavior of a black box? | [Theory 0.1](docs/notes/理想学习机23_理想物理学习机理论0.1.md) gives a learnability criterion for finite families. A learner can sometimes succeed even when training cannot tell two environments apart. |
+| 24–56 | Can a fixed circuit learn a rule, retain it and then learn its reverse? | [Theory 0.2](docs/notes/理想学习机理论0.2_资源信息与学习迭代.md) starts each cycle in the actual state left by the previous one. From any initial state, [a device with 11 bistable bits and 44 contacts](docs/notes/理想学习机27_反馈记忆与自主改学.md) succeeds at all three stages together with probability at least **92.6322%**, without a signal marking the switch. |
+| 57–70 | Why can a stable memory still draw power? | [Theory 0.3](docs/notes/理想物理学习机理论0.3.md) distinguishes stored information, incoming evidence and dissipation. In the isothermal model, tracking a changing signal can require continuous work even when the distribution of records is stationary. |
+| 71–89 | How can a machine use or correct an earlier decision in time? | The outcome of a previous update can guide [how fast to write the next one](docs/notes/理想学习机85_从改写后果中学习更新速度.md). A [task with four delayed responses](docs/notes/理想学习机89_延迟追责需要保留多少证据.md) yields an exact lower bound on how much history the controller needs. |
+| 90–91 | When does a change of mathematical representation repay its cost? | With a [fixed set of operations](docs/notes/理想学习机91_从物理后果到数学表达的改变.md), choosing an existing representation first beats the best fixed one on iteration **2**. Building one from parts first does so on iteration **3**, including verification, rollback and reset costs. |
+| 92–94 | Does observation order matter when [the same components](docs/notes/理想学习机93_共用物理元件的整机极限.md) must also reset? | A reversible device with seven bits must clear its scratch space without exporting extra records. At the best mean output, [adaptive observation](docs/notes/第94轮_十二次接触的下界和可逆装置.md) lowers the minimum worst-case number of contacts from **13 to 12**. |
+| 95–96 | Can a machine learn both a static response and its dynamics while acting? | Starting with [what a sampling interval hides](docs/notes/第95轮_采样间隔与动力生成元的辨识.md), we derive optimal output under three kinds of dynamics for [a rotor](docs/notes/第96轮_转台生产中的试验反馈与复位.md) that can use calibration, production feedback or both. |
 
-## Reproduce the results
+The paper and supporting notes are in Chinese. The [review of rounds 1–89](docs/notes/理想物理学习机_第01至89轮阶段总结.md) collects earlier devices and counterexamples. The [reference index](docs/REFERENCES.md) connects the paper to derivations and computational evidence. This repository includes selected records and programs. For some earlier experiments only the notes are included.
 
-Use Python 3.12 from the repository root. The first command replays the archived policies using the standard library alone. The next two commands install the numerical dependencies and regenerate all 14 reports. Use a fresh virtual environment.
+## Three decisions the results can inform
+
+### How much of the underlying rule must a learner identify?
+
+Consider finite sets of environments and policies, known observation laws and acceptance criteria, and independent, identically distributed observations conditional on the environment. Learning with arbitrarily high confidence is possible exactly when **each group of environments with identical observation laws shares at least one acceptable policy**. A physical device must still be able to execute that policy.
+
+In the [two-rate example in Section 6.2](docs/notes/第95轮_采样间隔与动力生成元的辨识.md), two equally likely rates give flip probabilities of 1/4 and 3/8 between consecutive samples. At that sampling interval, distinguishing the rates with 90% accuracy requires at least **90 endpoint readings**. Yet under both rates the best prediction for the next tick is to keep the current direction. Knowing the exact rate would not improve that decision.
+
+### Can extra energy make up for lost time?
+
+[Two records in round 71](docs/notes/理想学习机71_扩展状态与物理资源的替代关系.md) have equal bit counts, mutual information and free energy. With fixed readout polarity, one is correct 80% of the time, the other 20%. The target is 90%. When the controller cannot freely reverse that polarity, the first record can reach the target by the deadline. The second misses it even with the work limit removed. Where a record resides and how it drives an action matter when comparing machines.
+
+The [minimum net work for a bistable bit](docs/notes/第71轮_时间与跳变的联合最低功.md) illustrates why constraints must be applied together. Raising accuracy from 50% to 95% costs about **0.9252** units of $k_{\mathrm B}T$ with a four-unit time limit alone, **0.9309** with a cap of one expected jump alone and **0.9334** with both limits. Taking the larger of the two separate bounds still underestimates the joint cost.
+
+### What must the machine remember while it waits for feedback?
+
+In [round 89](docs/notes/理想学习机89_延迟追责需要保留多少证据.md), the machine commits to four directions before noisy feedback arrives. Under the specified delays and misalignment, it must correctly retract and correctly retain commands with at least 95% conditional success in each case. This decision requires exactly **16 distinguishable histories**. Four binary digits can encode them. The construction that meets the timing and load requirements uses 12 thermal bits and an external clock. The four-bit logical lower bound alone cannot tell us whether four physical components suffice.
+
+## A worked example · How much lost output can learning recover?
+
+Two unknown signs govern a rotor's static response and usual rotation after release. Calibration, feedback, production and reset share **291 ticks and 507 energy units**. Failed attempts also consume resources. The table gives the maximum number of good units under each policy restriction. Advance knowledge reveals both signs but leaves future disturbances unknown.
+
+| Dynamics | No learning | Calibration only | Feedback only | Both available | Signs known |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Deterministic (D) | 108 | 198 | 202.5 | **202.5** | 216 |
+| Stochastic (P) | 108 | 169.125 | 181.3103 | **181.3103** | 198 |
+| Bounded uncertainty (U) | 84 | 140 | 150.5 | **152** | 168 |
+
+In P, advance knowledge adds 90 good units over the no-learning baseline. Learning adds about 73.31, recovering **81.46%** of the gap. Production feedback alone achieves this optimum. The policy requests more evidence only when two readings in the first batch disagree. Compared with the best policy restricted to a single feedback update, it identifies both signs slightly less accurately but [delivers about 5.08 more good units on average](docs/REPRODUCING.md#accuracy).
+
+D has fixed directions and P allows independent random reversals. Both report expectations. U limits the number of reversals and takes the worst admissible path for each setting, then averages over four equally likely settings. The four guarantees are 154, 150, 154 and 150 units. The lowest is 150.
+
+## Evidence and limits
+
+- The paper gives statistical criteria, physical bounds, constructions that attain specific bounds and optima for finite models. For the rotor, D and U have analytic upper bounds. P uses exhaustive integer dynamic programming. Replaying a policy verifies that it achieves the reported value. Optimality also requires the bound or the recurrence.
+- Each model specifies its own physical assumptions. The rotor has a known family of candidate rules, fixed operating costs and specified feedback channels. Its baseline time and energy budgets reduce to the same constraint. Results for different devices cannot be combined into the performance of a single machine. Hardware tests, a universal minimum energy cost across architectures and discovery of arbitrary unknown laws remain open.
+
+## Reproduce the calculations
+
+Use Python 3.12 from the repository root with assertions enabled. The first command uses only the standard library to replay 58 policies and check the main rotor table.
 
 ```bash
 python checks.py
+```
+
+To regenerate and check all 14 reports, run the following in a virtual environment. This also covers minimum work in round 71, reversible observation in round 94 and identification of rules in round 95.
+
+```bash
 python -m pip install -r requirements.txt
 python reproduce.py
 ```
 
-Run `python reproduce.py --core` to regenerate just the six Appendix A reports. Keep assertions enabled. The script uses a temporary directory for computation, compares new results with `results/` and writes verified outputs to `generated/`. It needs no external data or GPU. A successful full run ends with `PASS: 14 regenerated reports checked.` followed by the output location.
+The last line of a successful full run starts with `PASS: 14 regenerated reports checked.` New outputs go to `generated/`, leaving the [reference results](results/) unchanged. Use `python reproduce.py --core` for the six Appendix A reports. After installation, no network connection, external data or GPU is needed. See the [reproduction guide](docs/REPRODUCING.md) and [source code](src/).
 
-## Scope
+## Citation
 
-The deterministic and stochastic scores are expectations. The uncertainty model takes the worst admissible path for each setting and then averages over four equally likely settings. Its reported 152 units correspond to guarantees of 154, 150, 154 and 150. The lowest of these is 150.
+理想物理学习机研究项目 (2026). *有限资源下理想物理学习机的可复现能力——从黑盒规律的辨识到行动反馈的净收益*. Research manuscript covering rounds 1–96, 31 December. In Chinese.
 
-The rotor uses a known family of candidate laws and fixed operation prices. At baseline, the time and energy constraints reduce to the same inequality. A separate bistable-memory model studies independent time and jump-count constraints. These are model-specific results without hardware measurements. Policy replay verifies attainability. Optimality also relies on the analytic bounds and the exhaustive recurrence in the paper.
+When quoting a result, specify the version, dynamics, feedback cost and scoring rule. For questions about a proof or calculation, include the relevant section, script, environment and any reproducible discrepancy.
 
 ## License
 
