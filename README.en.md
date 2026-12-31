@@ -10,6 +10,14 @@ Imagine a machine that must choose left or right. It learns several ticks later 
 
 Across 96 rounds, the project asks **what evidence suffices, whether the machine can act on it in time, and when learning pays for itself**. We account separately for what the designer supplied, what the machine learned from experience and what it actually accomplished. That comparison helps isolate the contribution of learning when prior knowledge, time and energy can all affect performance.
 
+## Research contributions and AI disclosure
+
+**Research lead · [baiyaoseshi](https://github.com/baiyaoseshi)** initiated the project, proposed its Five Rings framework for analyzing resources and information, and formulated the central question about ideal physical learners. Across the 96 rounds, baiyaoseshi defined distinct roles for prediction, physical execution and learning, set the assumptions about local observations and limited resources, chose the direction of each stage and revised assumptions in light of the results.
+
+**AI assistance · OpenAI ChatGPT and Codex** helped formulate models, derive results, explore proof strategies, look for counterexamples, design numerical experiments, implement and check calculations, organize the research notes, draft the paper and build the reproduction workflow. Both are disclosed as research tools and receive no authorship credit.
+
+[Six external works and how they relate to the paper](#related-work-and-sources) · [Full references](docs/REFERENCES.md#external-works)
+
 ## How the research developed
 
 | Rounds | Question | Selected finding |
@@ -61,6 +69,18 @@ D has fixed directions and P allows independent random reversals. Both report ex
 - The paper gives statistical criteria, physical bounds, constructions that attain specific bounds and optima for finite models. For the rotor, D and U have analytic upper bounds. P uses exhaustive integer dynamic programming. Replaying a policy verifies that it achieves the reported value. Optimality also requires the bound or the recurrence.
 - Each model specifies its own physical assumptions. The rotor has a known family of candidate rules, fixed operating costs and specified feedback channels. Its baseline time and energy budgets reduce to the same constraint. Results for different devices cannot be combined into the performance of a single machine. Hardware tests, a universal minimum energy cost across architectures and discovery of arbitrary unknown laws remain open.
 
+## Related work and sources
+
+The six references below were added in this revision to compare methods and assumptions. The proofs, constructions and numerical results in the paper are documented in [25 project records](docs/REFERENCES.md). These comparisons do not establish priority or independently validate the results.
+
+| Topic | External work | Question in this paper |
+| --- | --- | --- |
+| Statistical decisions | [E1 · Blackwell (1951)](https://digicoll.lib.berkeley.edu/record/112749/files/math_s2_article-08.pdf#page=1) compares experiments by attainable risk. | When can indistinguishable environments share one acceptable policy? (§2) |
+| Information and work | [E2 · Horowitz & Esposito (2014)](https://doi.org/10.1103/PhysRevX.4.031015) study continuous information flow. [E3 · Goldt & Seifert (2017)](https://doi.org/10.1103/PhysRevLett.118.010601) bound information gain by the thermodynamic cost of learning. | How do the free energy of a record and the power needed to keep tracking a signal differ? (§3) |
+| Bit reset | [E4 · Mulder et al. (2025)](https://doi.org/10.1103/PhysRevE.111.044141) distinguish limits on total activity from limits on duration. | How much work is required under both limits? (§4.1) |
+| Sequential experiments | [E5 · Chernoff (1959)](https://doi.org/10.1214/aoms/1177706205) studies how evidence guides the next experiment and when to stop. | Can adaptive observation reduce the number of contacts when the machine must clear temporary memory? (§5.2) |
+| Costly feedback | [E6 · Tucker et al. (2023)](https://proceedings.mlr.press/v216/tucker23a.html) study regret when reward observations carry a cost. | What output is attainable when feedback consumes production time and energy? (§§7–11) |
+
 ## Reproduce the calculations
 
 Use Python 3.12 from the repository root with assertions enabled. The first command uses only the standard library to replay 58 policies and check the main rotor table.
@@ -80,7 +100,7 @@ The last line of a successful full run starts with `PASS: 14 regenerated reports
 
 ## Citation
 
-理想物理学习机研究项目 (2026). *有限资源下理想物理学习机的可复现能力——从黑盒规律的辨识到行动反馈的净收益*. Research manuscript covering rounds 1–96, 31 December. In Chinese.
+baiyaoseshi (research lead), 理想物理学习机研究项目 (2026). *有限资源下理想物理学习机的可复现能力——从黑盒规律的辨识到行动反馈的净收益*. Research manuscript covering rounds 1–96, 31 December. In Chinese.
 
 When quoting a result, specify the version, dynamics, feedback cost and scoring rule. For questions about a proof or calculation, include the relevant section, script, environment and any reproducible discrepancy.
 

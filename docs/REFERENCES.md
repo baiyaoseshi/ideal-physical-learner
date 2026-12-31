@@ -2,7 +2,7 @@
 
 [论文 PDF](../paper/有限资源下理想物理学习机的可复现能力.pdf) · [Markdown 正文](../paper/有限资源下理想物理学习机的可复现能力.md) · [复算说明](REPRODUCING.md)
 
-下列编号与论文末尾的参考资料一致。第 19 项保存了最优策略树和精确分数，其余 24 项是研究记录。各记录描述的是当时的实验条件，所用的记忆模型、许可动作和供能设置可能不同。
+下表列出项目内部资料 [1–25]，编号与论文一致。第三方文献另列为 [E1–E6](#external-works)。第 19 项保存了最优策略树和精确分数，其余 24 项是研究记录。各记录描述的是当时的实验条件，所用的记忆模型、许可动作和供能设置可能不同。
 
 | 编号 | 研究记录 |
 | ---: | --- |
@@ -42,14 +42,36 @@
 - [第 94 轮专题　自适应接触的平均交付上界](notes/第94轮_自适应接触的平均交付上界.md)
 - [第 95 轮推导　两种规律的辨识与整机最优分配](notes/第95轮_两种规律的辨识与整机最优分配.md)
 
-## 相关领域阅读
+<a name="external-works"></a>
 
-以下三篇论文是为仓库读者补充的外部阅读线索，单独列出，不计入原稿的 25 项内部参考资料。它们分别从学习的热力学成本、付费观测与单比特复位的时间约束切入。
+## 第三方文献与章节对照
 
-- Goldt, S. & Seifert, U. (2017). [Stochastic Thermodynamics of Learning](https://doi.org/10.1103/PhysRevLett.118.010601). *Physical Review Letters*, 118, 010601.
-- Tucker, A. D., Biddulph, C., Wang, C. & Joachims, T. (2023). [Bandits with costly reward observations](https://proceedings.mlr.press/v216/tucker23a.html). *Proceedings of Machine Learning Research*, 216, 2147–2156.
-- Mulder, D., Ouldridge, T. E. & ten Wolde, P. R. (2025). [Bit reset protocols that obey activity-constrained speed limits do not minimize work for a given speed](https://doi.org/10.1103/PhysRevE.111.044141). *Physical Review E*, 111, 044141.
+本次修订补列六篇第三方文献，用来比较研究问题、假设和评价方法。本文的具体证明、构造和数值结果见项目内部资料 [1–25]。下列对照不构成系统综述、首创性认定或第三方对本项目的独立验证。
+
+[E1] Blackwell, D. (1951). [Comparison of Experiments](https://digicoll.lib.berkeley.edu/record/112749/files/math_s2_article-08.pdf#page=1). *Proceedings of the Second Berkeley Symposium on Mathematical Statistics and Probability*, 93–102.
+
+**第 2 节**　Blackwell 通过决策者能够达到的风险来比较实验提供的信息。本文固定验收任务，问观测上不可区分的环境是否共享合格策略，以及该策略能否由给定机体执行。
+
+[E2] Horowitz, J. M. & Esposito, M. (2014). [Thermodynamics with Continuous Information Flow](https://doi.org/10.1103/PhysRevX.4.031015). *Physical Review X*, 4, 031015.
+
+**第 3.2 节**　Horowitz 与 Esposito 分析子系统间的持续信息流如何进入熵收支。本文在外生信号与机器分开跳变的模型中，区分当前记录与持续追踪信号所需的净功率。
+
+[E3] Goldt, S. & Seifert, U. (2017). [Stochastic Thermodynamics of Learning](https://doi.org/10.1103/PhysRevLett.118.010601). *Physical Review Letters*, 118, 010601.
+
+**第 3 节**　Goldt 与 Seifert 用学习的热力学代价约束神经网络学习分类规则时获得的信息量。本文分别核算记录的自由能、补充证据的速率与耗散。
+
+[E4] Mulder, D., Ouldridge, T. E. & ten Wolde, P. R. (2025). [Bit reset protocols that obey activity-constrained speed limits do not minimize work for a given speed](https://doi.org/10.1103/PhysRevE.111.044141). *Physical Review E*, 111, 044141.
+
+**第 4.1 节**　Mulder 等指出，在给定总活动量下优化的单比特复位方案，在给定时长下未必耗功最低。本文对双稳态记录位同时施加时间与期望跳变次数两项限制，计算联合约束下的最低净功。
+
+[E5] Chernoff, H. (1959). [Sequential Design of Experiments](https://doi.org/10.1214/aoms/1177706205). *The Annals of Mathematical Statistics*, 30(3), 755–770.
+
+**第 5.2、8–11 节**　Chernoff 研究如何根据已有数据选择下一次试验或停止取证，并在特定条件下分析采样成本趋零时的渐近最优性。本文在固定期限下，分别计算可逆装置所需的最少接触次数和转台的最大交付量。
+
+[E6] Tucker, A. D., Biddulph, C., Wang, C. & Joachims, T. (2023). [Bandits with costly reward observations](https://proceedings.mlr.press/v216/tucker23a.html). *Proceedings of Machine Learning Research*, 216, 2147–2156.
+
+**第 7–11 节**　Tucker 等研究付费观察奖励时的探索与利用权衡，给出遗憾界。本文让反馈与生产共用时间和供能预算，以合格件数衡量取得证据的收益。
 
 ## 版本说明
 
-PDF 保留综合论文原貌。Markdown 版调整了附录中的路径与链接。研究记录保留各自的轮次，去掉了对话称谓和旧运行命令，未收录的二级资料以文字提及。原图保存在 [figures](figures/)。本目录用于追溯论文中的结果，不包含全部 96 轮的程序或所有工作底稿。
+本次修订在 PDF 前增加研究分工与第三方文献说明，原有 14 页的页码、证明和数值保持不变。Markdown 版在引言前说明研究分工与文献关系，并在文末列出完整书目。研究记录保留各自的轮次，去掉了对话称谓和旧运行命令，未收录的二级资料以文字提及。原图保存在 [figures](figures/)。本目录用于追溯论文中的结果，不包含全部 96 轮的程序或所有工作底稿。
