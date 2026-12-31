@@ -1,0 +1,3869 @@
+{
+  "ticks_excluding_start_reset": true,
+  "costs": {
+    "N": 3,
+    "R": 4,
+    "C": 6,
+    "L": 7
+  },
+  "first_strict_ticks": [
+    14,
+    16
+  ],
+  "cases": {
+    "0": {
+      "no_read": {
+        "average": {
+          "guarantee_sum": 0,
+          "mean": "0",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_misses": [],
+          "kept": 1
+        },
+        "strict": {
+          "guarantee_sum": 0,
+          "mean": "0",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_misses": [],
+          "kept": 1
+        }
+      },
+      "read": {
+        "average": {
+          "guarantee_sum": 0,
+          "mean": "0",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_misses": [],
+          "kept": 1
+        },
+        "strict": {
+          "guarantee_sum": 0,
+          "mean": "0",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_misses": [],
+          "kept": 1
+        }
+      },
+      "all": {
+        "average": {
+          "guarantee_sum": 0,
+          "mean": "0",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_misses": [],
+          "kept": 1
+        },
+        "strict": {
+          "guarantee_sum": 0,
+          "mean": "0",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_misses": [],
+          "kept": 1
+        }
+      }
+    },
+    "1": {
+      "no_read": {
+        "average": {
+          "guarantee_sum": 0,
+          "mean": "0",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_misses": [],
+          "kept": 1
+        },
+        "strict": {
+          "guarantee_sum": 0,
+          "mean": "0",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_misses": [],
+          "kept": 1
+        }
+      },
+      "read": {
+        "average": {
+          "guarantee_sum": 0,
+          "mean": "0",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_misses": [],
+          "kept": 1
+        },
+        "strict": {
+          "guarantee_sum": 0,
+          "mean": "0",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_misses": [],
+          "kept": 1
+        }
+      },
+      "all": {
+        "average": {
+          "guarantee_sum": 0,
+          "mean": "0",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_misses": [],
+          "kept": 1
+        },
+        "strict": {
+          "guarantee_sum": 0,
+          "mean": "0",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_misses": [],
+          "kept": 1
+        }
+      }
+    },
+    "2": {
+      "no_read": {
+        "average": {
+          "guarantee_sum": 0,
+          "mean": "0",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_misses": [],
+          "kept": 1
+        },
+        "strict": {
+          "guarantee_sum": 0,
+          "mean": "0",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_misses": [],
+          "kept": 1
+        }
+      },
+      "read": {
+        "average": {
+          "guarantee_sum": 0,
+          "mean": "0",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_misses": [],
+          "kept": 1
+        },
+        "strict": {
+          "guarantee_sum": 0,
+          "mean": "0",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_misses": [],
+          "kept": 1
+        }
+      },
+      "all": {
+        "average": {
+          "guarantee_sum": 0,
+          "mean": "0",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_misses": [],
+          "kept": 1
+        },
+        "strict": {
+          "guarantee_sum": 0,
+          "mean": "0",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_misses": [],
+          "kept": 1
+        }
+      }
+    },
+    "3": {
+      "no_read": {
+        "average": {
+          "guarantee_sum": 0,
+          "mean": "0",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_misses": [
+            "N3"
+          ],
+          "kept": 1
+        },
+        "strict": {
+          "guarantee_sum": 0,
+          "mean": "0",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_misses": [
+            "N3"
+          ],
+          "kept": 1
+        }
+      },
+      "read": {
+        "average": {
+          "guarantee_sum": 0,
+          "mean": "0",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_misses": [
+            "N3"
+          ],
+          "kept": 1
+        },
+        "strict": {
+          "guarantee_sum": 0,
+          "mean": "0",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_misses": [
+            "N3"
+          ],
+          "kept": 1
+        }
+      },
+      "all": {
+        "average": {
+          "guarantee_sum": 0,
+          "mean": "0",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_misses": [
+            "N3"
+          ],
+          "kept": 1
+        },
+        "strict": {
+          "guarantee_sum": 0,
+          "mean": "0",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_misses": [
+            "N3"
+          ],
+          "kept": 1
+        }
+      }
+    },
+    "4": {
+      "no_read": {
+        "average": {
+          "guarantee_sum": 0,
+          "mean": "0",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_misses": [
+            "N3"
+          ],
+          "kept": 1
+        },
+        "strict": {
+          "guarantee_sum": 0,
+          "mean": "0",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_misses": [
+            "N3"
+          ],
+          "kept": 1
+        }
+      },
+      "read": {
+        "average": {
+          "guarantee_sum": 0,
+          "mean": "0",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_misses": [
+            "N3"
+          ],
+          "kept": 1
+        },
+        "strict": {
+          "guarantee_sum": 0,
+          "mean": "0",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_misses": [
+            "N3"
+          ],
+          "kept": 1
+        }
+      },
+      "all": {
+        "average": {
+          "guarantee_sum": 0,
+          "mean": "0",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_misses": [
+            "N3"
+          ],
+          "kept": 1
+        },
+        "strict": {
+          "guarantee_sum": 0,
+          "mean": "0",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_misses": [
+            "N3"
+          ],
+          "kept": 1
+        }
+      }
+    },
+    "5": {
+      "no_read": {
+        "average": {
+          "guarantee_sum": 0,
+          "mean": "0",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_misses": [
+            "N3"
+          ],
+          "kept": 1
+        },
+        "strict": {
+          "guarantee_sum": 0,
+          "mean": "0",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_misses": [
+            "N3"
+          ],
+          "kept": 1
+        }
+      },
+      "read": {
+        "average": {
+          "guarantee_sum": 0,
+          "mean": "0",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_misses": [
+            "N3"
+          ],
+          "kept": 1
+        },
+        "strict": {
+          "guarantee_sum": 0,
+          "mean": "0",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_misses": [
+            "N3"
+          ],
+          "kept": 1
+        }
+      },
+      "all": {
+        "average": {
+          "guarantee_sum": 0,
+          "mean": "0",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_misses": [
+            "N3"
+          ],
+          "kept": 1
+        },
+        "strict": {
+          "guarantee_sum": 0,
+          "mean": "0",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_misses": [
+            "N3"
+          ],
+          "kept": 1
+        }
+      }
+    },
+    "6": {
+      "no_read": {
+        "average": {
+          "guarantee_sum": 1,
+          "mean": "1/4",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "all_misses": [
+            "N3",
+            "N3"
+          ],
+          "kept": 2
+        },
+        "strict": {
+          "guarantee_sum": 1,
+          "mean": "1/4",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "all_misses": [
+            "N3",
+            "N3"
+          ],
+          "kept": 2
+        }
+      },
+      "read": {
+        "average": {
+          "guarantee_sum": 1,
+          "mean": "1/4",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "all_misses": [
+            "N3",
+            "N3"
+          ],
+          "kept": 2
+        },
+        "strict": {
+          "guarantee_sum": 1,
+          "mean": "1/4",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "all_misses": [
+            "N3",
+            "N3"
+          ],
+          "kept": 2
+        }
+      },
+      "all": {
+        "average": {
+          "guarantee_sum": 1,
+          "mean": "1/4",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "all_misses": [
+            "N3",
+            "N3"
+          ],
+          "kept": 2
+        },
+        "strict": {
+          "guarantee_sum": 1,
+          "mean": "1/4",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "all_misses": [
+            "N3",
+            "N3"
+          ],
+          "kept": 2
+        }
+      }
+    },
+    "7": {
+      "no_read": {
+        "average": {
+          "guarantee_sum": 1,
+          "mean": "1/4",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "all_misses": [
+            "N3",
+            "N3"
+          ],
+          "kept": 2
+        },
+        "strict": {
+          "guarantee_sum": 1,
+          "mean": "1/4",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "all_misses": [
+            "N3",
+            "N3"
+          ],
+          "kept": 2
+        }
+      },
+      "read": {
+        "average": {
+          "guarantee_sum": 1,
+          "mean": "1/4",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "all_misses": [
+            "N3",
+            "N3"
+          ],
+          "kept": 2
+        },
+        "strict": {
+          "guarantee_sum": 1,
+          "mean": "1/4",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "all_misses": [
+            "N3",
+            "N3"
+          ],
+          "kept": 2
+        }
+      },
+      "all": {
+        "average": {
+          "guarantee_sum": 1,
+          "mean": "1/4",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "all_misses": [
+            "N3",
+            "N3"
+          ],
+          "kept": 2
+        },
+        "strict": {
+          "guarantee_sum": 1,
+          "mean": "1/4",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "all_misses": [
+            "N3",
+            "N3"
+          ],
+          "kept": 2
+        }
+      }
+    },
+    "8": {
+      "no_read": {
+        "average": {
+          "guarantee_sum": 1,
+          "mean": "1/4",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "all_misses": [
+            "N3",
+            "N3"
+          ],
+          "kept": 2
+        },
+        "strict": {
+          "guarantee_sum": 1,
+          "mean": "1/4",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "all_misses": [
+            "N3",
+            "N3"
+          ],
+          "kept": 2
+        }
+      },
+      "read": {
+        "average": {
+          "guarantee_sum": 1,
+          "mean": "1/4",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "all_misses": [
+            "N3",
+            "N3"
+          ],
+          "kept": 2
+        },
+        "strict": {
+          "guarantee_sum": 1,
+          "mean": "1/4",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "all_misses": [
+            "N3",
+            "N3"
+          ],
+          "kept": 2
+        }
+      },
+      "all": {
+        "average": {
+          "guarantee_sum": 1,
+          "mean": "1/4",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "all_misses": [
+            "N3",
+            "N3"
+          ],
+          "kept": 2
+        },
+        "strict": {
+          "guarantee_sum": 1,
+          "mean": "1/4",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "all_misses": [
+            "N3",
+            "N3"
+          ],
+          "kept": 2
+        }
+      }
+    },
+    "9": {
+      "no_read": {
+        "average": {
+          "guarantee_sum": 2,
+          "mean": "1/2",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            2
+          ],
+          "all_misses": [
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 3
+        },
+        "strict": {
+          "guarantee_sum": 2,
+          "mean": "1/2",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            2
+          ],
+          "all_misses": [
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 3
+        }
+      },
+      "read": {
+        "average": {
+          "guarantee_sum": 2,
+          "mean": "1/2",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            2
+          ],
+          "all_misses": [
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 3
+        },
+        "strict": {
+          "guarantee_sum": 2,
+          "mean": "1/2",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            2
+          ],
+          "all_misses": [
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 3
+        }
+      },
+      "all": {
+        "average": {
+          "guarantee_sum": 2,
+          "mean": "1/2",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            2
+          ],
+          "all_misses": [
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 3
+        },
+        "strict": {
+          "guarantee_sum": 2,
+          "mean": "1/2",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            2
+          ],
+          "all_misses": [
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 3
+        }
+      }
+    },
+    "10": {
+      "no_read": {
+        "average": {
+          "guarantee_sum": 2,
+          "mean": "1/2",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            2
+          ],
+          "all_misses": [
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 3
+        },
+        "strict": {
+          "guarantee_sum": 2,
+          "mean": "1/2",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            2
+          ],
+          "all_misses": [
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 3
+        }
+      },
+      "read": {
+        "average": {
+          "guarantee_sum": 2,
+          "mean": "1/2",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            2
+          ],
+          "all_misses": [
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 5
+        },
+        "strict": {
+          "guarantee_sum": 2,
+          "mean": "1/2",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            2
+          ],
+          "all_misses": [
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 5
+        }
+      },
+      "all": {
+        "average": {
+          "guarantee_sum": 2,
+          "mean": "1/2",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            2
+          ],
+          "all_misses": [
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 5
+        },
+        "strict": {
+          "guarantee_sum": 2,
+          "mean": "1/2",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            2
+          ],
+          "all_misses": [
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 5
+        }
+      }
+    },
+    "11": {
+      "no_read": {
+        "average": {
+          "guarantee_sum": 2,
+          "mean": "1/2",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            2
+          ],
+          "all_misses": [
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 3
+        },
+        "strict": {
+          "guarantee_sum": 2,
+          "mean": "1/2",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            2
+          ],
+          "all_misses": [
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 3
+        }
+      },
+      "read": {
+        "average": {
+          "guarantee_sum": 2,
+          "mean": "1/2",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            2
+          ],
+          "all_misses": [
+            "R3",
+            "R3",
+            "N2"
+          ],
+          "kept": 4
+        },
+        "strict": {
+          "guarantee_sum": 2,
+          "mean": "1/2",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            2
+          ],
+          "all_misses": [
+            "R3",
+            "R3",
+            "N2"
+          ],
+          "kept": 4
+        }
+      },
+      "all": {
+        "average": {
+          "guarantee_sum": 2,
+          "mean": "1/2",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            2
+          ],
+          "all_misses": [
+            "R3",
+            "R3",
+            "N2"
+          ],
+          "kept": 4
+        },
+        "strict": {
+          "guarantee_sum": 2,
+          "mean": "1/2",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            2
+          ],
+          "all_misses": [
+            "R3",
+            "R3",
+            "N2"
+          ],
+          "kept": 4
+        }
+      }
+    },
+    "12": {
+      "no_read": {
+        "average": {
+          "guarantee_sum": 3,
+          "mean": "3/4",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            3
+          ],
+          "all_misses": [
+            "N3",
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 5
+        },
+        "strict": {
+          "guarantee_sum": 3,
+          "mean": "3/4",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            3
+          ],
+          "all_misses": [
+            "N3",
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 5
+        }
+      },
+      "read": {
+        "average": {
+          "guarantee_sum": 3,
+          "mean": "3/4",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            3
+          ],
+          "all_misses": [
+            "N3",
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 8
+        },
+        "strict": {
+          "guarantee_sum": 3,
+          "mean": "3/4",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            3
+          ],
+          "all_misses": [
+            "N3",
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 8
+        }
+      },
+      "all": {
+        "average": {
+          "guarantee_sum": 3,
+          "mean": "3/4",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            3
+          ],
+          "all_misses": [
+            "N3",
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 8
+        },
+        "strict": {
+          "guarantee_sum": 3,
+          "mean": "3/4",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            3
+          ],
+          "all_misses": [
+            "N3",
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 8
+        }
+      }
+    },
+    "13": {
+      "no_read": {
+        "average": {
+          "guarantee_sum": 3,
+          "mean": "3/4",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            3
+          ],
+          "all_misses": [
+            "N3",
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 5
+        },
+        "strict": {
+          "guarantee_sum": 3,
+          "mean": "3/4",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            3
+          ],
+          "all_misses": [
+            "N3",
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 5
+        }
+      },
+      "read": {
+        "average": {
+          "guarantee_sum": 3,
+          "mean": "3/4",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            3
+          ],
+          "all_misses": [
+            "N3",
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 9
+        },
+        "strict": {
+          "guarantee_sum": 3,
+          "mean": "3/4",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            3
+          ],
+          "all_misses": [
+            "N3",
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 9
+        }
+      },
+      "all": {
+        "average": {
+          "guarantee_sum": 3,
+          "mean": "3/4",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            3
+          ],
+          "all_misses": [
+            "N3",
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 11
+        },
+        "strict": {
+          "guarantee_sum": 3,
+          "mean": "3/4",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            3
+          ],
+          "all_misses": [
+            "N3",
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 11
+        }
+      }
+    },
+    "14": {
+      "no_read": {
+        "average": {
+          "guarantee_sum": 3,
+          "mean": "3/4",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            3
+          ],
+          "all_misses": [
+            "N3",
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 5
+        },
+        "strict": {
+          "guarantee_sum": 3,
+          "mean": "3/4",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            3
+          ],
+          "all_misses": [
+            "N3",
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 5
+        }
+      },
+      "read": {
+        "average": {
+          "guarantee_sum": 4,
+          "mean": "1",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            1,
+            3
+          ],
+          "all_misses": [
+            "R3",
+            "R3",
+            "N2",
+            "N2"
+          ],
+          "kept": 10
+        },
+        "strict": {
+          "guarantee_sum": 4,
+          "mean": "1",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            1,
+            3
+          ],
+          "all_misses": [
+            "R3",
+            "R3",
+            "N2",
+            "N2"
+          ],
+          "kept": 10
+        }
+      },
+      "all": {
+        "average": {
+          "guarantee_sum": 4,
+          "mean": "1",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            1,
+            3
+          ],
+          "all_misses": [
+            "R3",
+            "R3",
+            "N2",
+            "N2"
+          ],
+          "kept": 11
+        },
+        "strict": {
+          "guarantee_sum": 4,
+          "mean": "1",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            1,
+            3
+          ],
+          "all_misses": [
+            "R3",
+            "R3",
+            "N2",
+            "N2"
+          ],
+          "kept": 11
+        }
+      }
+    },
+    "15": {
+      "no_read": {
+        "average": {
+          "guarantee_sum": 4,
+          "mean": "1",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "all_misses": [
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 6
+        },
+        "strict": {
+          "guarantee_sum": 4,
+          "mean": "1",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "all_misses": [
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 6
+        }
+      },
+      "read": {
+        "average": {
+          "guarantee_sum": 4,
+          "mean": "1",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "all_misses": [
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 13
+        },
+        "strict": {
+          "guarantee_sum": 4,
+          "mean": "1",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "all_misses": [
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 13
+        }
+      },
+      "all": {
+        "average": {
+          "guarantee_sum": 4,
+          "mean": "1",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "all_misses": [
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 13
+        },
+        "strict": {
+          "guarantee_sum": 4,
+          "mean": "1",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "all_misses": [
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 13
+        }
+      }
+    },
+    "16": {
+      "no_read": {
+        "average": {
+          "guarantee_sum": 4,
+          "mean": "1",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "all_misses": [
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 6
+        },
+        "strict": {
+          "guarantee_sum": 4,
+          "mean": "1",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "all_misses": [
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 6
+        }
+      },
+      "read": {
+        "average": {
+          "guarantee_sum": 4,
+          "mean": "1",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "all_misses": [
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 19
+        },
+        "strict": {
+          "guarantee_sum": 4,
+          "mean": "1",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "all_misses": [
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 19
+        }
+      },
+      "all": {
+        "average": {
+          "guarantee_sum": 5,
+          "mean": "5/4",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            2,
+            3
+          ],
+          "all_misses": [
+            "L3",
+            "N2",
+            "N2",
+            "N2"
+          ],
+          "kept": 23
+        },
+        "strict": {
+          "guarantee_sum": 5,
+          "mean": "5/4",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            2,
+            3
+          ],
+          "all_misses": [
+            "L3",
+            "N2",
+            "N2",
+            "N2"
+          ],
+          "kept": 23
+        }
+      }
+    },
+    "17": {
+      "no_read": {
+        "average": {
+          "guarantee_sum": 4,
+          "mean": "1",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "all_misses": [
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 6
+        },
+        "strict": {
+          "guarantee_sum": 4,
+          "mean": "1",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "all_misses": [
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 6
+        }
+      },
+      "read": {
+        "average": {
+          "guarantee_sum": 6,
+          "mean": "3/2",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            2,
+            4
+          ],
+          "all_misses": [
+            "R3",
+            "R3",
+            "N2",
+            "N2",
+            "N2"
+          ],
+          "kept": 19
+        },
+        "strict": {
+          "guarantee_sum": 6,
+          "mean": "3/2",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            2,
+            4
+          ],
+          "all_misses": [
+            "R3",
+            "R3",
+            "N2",
+            "N2",
+            "N2"
+          ],
+          "kept": 19
+        }
+      },
+      "all": {
+        "average": {
+          "guarantee_sum": 6,
+          "mean": "3/2",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            2,
+            4
+          ],
+          "all_misses": [
+            "R3",
+            "R3",
+            "N2",
+            "N2",
+            "N2"
+          ],
+          "kept": 26
+        },
+        "strict": {
+          "guarantee_sum": 6,
+          "mean": "3/2",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            2,
+            4
+          ],
+          "all_misses": [
+            "R3",
+            "R3",
+            "N2",
+            "N2",
+            "N2"
+          ],
+          "kept": 26
+        }
+      }
+    },
+    "18": {
+      "no_read": {
+        "average": {
+          "guarantee_sum": 5,
+          "mean": "5/4",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            5
+          ],
+          "all_misses": [
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 9
+        },
+        "strict": {
+          "guarantee_sum": 5,
+          "mean": "5/4",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            5
+          ],
+          "all_misses": [
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 9
+        }
+      },
+      "read": {
+        "average": {
+          "guarantee_sum": 6,
+          "mean": "3/2",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            2,
+            4
+          ],
+          "all_misses": [
+            "R3",
+            "R3",
+            "N2",
+            "N2",
+            "N2"
+          ],
+          "kept": 27
+        },
+        "strict": {
+          "guarantee_sum": 6,
+          "mean": "3/2",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            2,
+            4
+          ],
+          "all_misses": [
+            "R3",
+            "R3",
+            "N2",
+            "N2",
+            "N2"
+          ],
+          "kept": 27
+        }
+      },
+      "all": {
+        "average": {
+          "guarantee_sum": 6,
+          "mean": "3/2",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            2,
+            4
+          ],
+          "all_misses": [
+            "R3",
+            "R3",
+            "N2",
+            "N2",
+            "N2"
+          ],
+          "kept": 33
+        },
+        "strict": {
+          "guarantee_sum": 6,
+          "mean": "3/2",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            2,
+            4
+          ],
+          "all_misses": [
+            "R3",
+            "R3",
+            "N2",
+            "N2",
+            "N2"
+          ],
+          "kept": 33
+        }
+      }
+    },
+    "19": {
+      "no_read": {
+        "average": {
+          "guarantee_sum": 5,
+          "mean": "5/4",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            5
+          ],
+          "all_misses": [
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 9
+        },
+        "strict": {
+          "guarantee_sum": 5,
+          "mean": "5/4",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            5
+          ],
+          "all_misses": [
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 9
+        }
+      },
+      "read": {
+        "average": {
+          "guarantee_sum": 6,
+          "mean": "3/2",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            2,
+            4
+          ],
+          "all_misses": [
+            "R3",
+            "R3",
+            "R2",
+            "R2",
+            "N1"
+          ],
+          "kept": 32
+        },
+        "strict": {
+          "guarantee_sum": 6,
+          "mean": "3/2",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            2,
+            4
+          ],
+          "all_misses": [
+            "R3",
+            "R3",
+            "R2",
+            "R2",
+            "N1"
+          ],
+          "kept": 32
+        }
+      },
+      "all": {
+        "average": {
+          "guarantee_sum": 7,
+          "mean": "7/4",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            3,
+            4
+          ],
+          "all_misses": [
+            "L3",
+            "N2",
+            "N2",
+            "N2",
+            "N2"
+          ],
+          "kept": 36
+        },
+        "strict": {
+          "guarantee_sum": 7,
+          "mean": "7/4",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            3,
+            4
+          ],
+          "all_misses": [
+            "L3",
+            "N2",
+            "N2",
+            "N2",
+            "N2"
+          ],
+          "kept": 36
+        }
+      }
+    },
+    "20": {
+      "no_read": {
+        "average": {
+          "guarantee_sum": 5,
+          "mean": "5/4",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            5
+          ],
+          "all_misses": [
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 9
+        },
+        "strict": {
+          "guarantee_sum": 5,
+          "mean": "5/4",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            5
+          ],
+          "all_misses": [
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 9
+        }
+      },
+      "read": {
+        "average": {
+          "guarantee_sum": 8,
+          "mean": "2",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            3,
+            5
+          ],
+          "all_misses": [
+            "R3",
+            "R3",
+            "N2",
+            "N2",
+            "N2",
+            "N2"
+          ],
+          "kept": 39
+        },
+        "strict": {
+          "guarantee_sum": 8,
+          "mean": "2",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            3,
+            5
+          ],
+          "all_misses": [
+            "R3",
+            "R3",
+            "N2",
+            "N2",
+            "N2",
+            "N2"
+          ],
+          "kept": 39
+        }
+      },
+      "all": {
+        "average": {
+          "guarantee_sum": 8,
+          "mean": "2",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            3,
+            5
+          ],
+          "all_misses": [
+            "R3",
+            "R3",
+            "N2",
+            "N2",
+            "N2",
+            "N2"
+          ],
+          "kept": 53
+        },
+        "strict": {
+          "guarantee_sum": 8,
+          "mean": "2",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            3,
+            5
+          ],
+          "all_misses": [
+            "R3",
+            "R3",
+            "N2",
+            "N2",
+            "N2",
+            "N2"
+          ],
+          "kept": 53
+        }
+      }
+    },
+    "21": {
+      "no_read": {
+        "average": {
+          "guarantee_sum": 6,
+          "mean": "3/2",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            6
+          ],
+          "all_misses": [
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 11
+        },
+        "strict": {
+          "guarantee_sum": 6,
+          "mean": "3/2",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            6
+          ],
+          "all_misses": [
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 11
+        }
+      },
+      "read": {
+        "average": {
+          "guarantee_sum": 8,
+          "mean": "2",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            3,
+            5
+          ],
+          "all_misses": [
+            "R3",
+            "R3",
+            "N2",
+            "N2",
+            "N2",
+            "N2"
+          ],
+          "kept": 45
+        },
+        "strict": {
+          "guarantee_sum": 8,
+          "mean": "2",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            3,
+            5
+          ],
+          "all_misses": [
+            "R3",
+            "R3",
+            "N2",
+            "N2",
+            "N2",
+            "N2"
+          ],
+          "kept": 45
+        }
+      },
+      "all": {
+        "average": {
+          "guarantee_sum": 8,
+          "mean": "2",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            3,
+            5
+          ],
+          "all_misses": [
+            "R3",
+            "R3",
+            "N2",
+            "N2",
+            "N2",
+            "N2"
+          ],
+          "kept": 68
+        },
+        "strict": {
+          "guarantee_sum": 8,
+          "mean": "2",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            3,
+            5
+          ],
+          "all_misses": [
+            "R3",
+            "R3",
+            "N2",
+            "N2",
+            "N2",
+            "N2"
+          ],
+          "kept": 68
+        }
+      }
+    },
+    "22": {
+      "no_read": {
+        "average": {
+          "guarantee_sum": 6,
+          "mean": "3/2",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            6
+          ],
+          "all_misses": [
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 11
+        },
+        "strict": {
+          "guarantee_sum": 6,
+          "mean": "3/2",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            6
+          ],
+          "all_misses": [
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 11
+        }
+      },
+      "read": {
+        "average": {
+          "guarantee_sum": 9,
+          "mean": "9/4",
+          "floor": 0,
+          "per_setting": [
+            0,
+            1,
+            3,
+            5
+          ],
+          "all_misses": [
+            "R3",
+            "R3",
+            "R2",
+            "R2",
+            "N1",
+            "N1"
+          ],
+          "kept": 61
+        },
+        "strict": {
+          "guarantee_sum": 9,
+          "mean": "9/4",
+          "floor": 0,
+          "per_setting": [
+            0,
+            1,
+            3,
+            5
+          ],
+          "all_misses": [
+            "R3",
+            "R3",
+            "R2",
+            "R2",
+            "N1",
+            "N1"
+          ],
+          "kept": 61
+        }
+      },
+      "all": {
+        "average": {
+          "guarantee_sum": 9,
+          "mean": "9/4",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            4,
+            5
+          ],
+          "all_misses": [
+            "L3",
+            "N2",
+            "N2",
+            "N2",
+            "N2",
+            "N2"
+          ],
+          "kept": 86
+        },
+        "strict": {
+          "guarantee_sum": 9,
+          "mean": "9/4",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            4,
+            5
+          ],
+          "all_misses": [
+            "L3",
+            "N2",
+            "N2",
+            "N2",
+            "N2",
+            "N2"
+          ],
+          "kept": 86
+        }
+      }
+    },
+    "23": {
+      "no_read": {
+        "average": {
+          "guarantee_sum": 6,
+          "mean": "3/2",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            6
+          ],
+          "all_misses": [
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 11
+        },
+        "strict": {
+          "guarantee_sum": 6,
+          "mean": "3/2",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            6
+          ],
+          "all_misses": [
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 11
+        }
+      },
+      "read": {
+        "average": {
+          "guarantee_sum": 10,
+          "mean": "5/2",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            4,
+            6
+          ],
+          "all_misses": [
+            "R3",
+            "R3",
+            "N2",
+            "N2",
+            "N2",
+            "N2",
+            "N2"
+          ],
+          "kept": 70
+        },
+        "strict": {
+          "guarantee_sum": 10,
+          "mean": "5/2",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            4,
+            6
+          ],
+          "all_misses": [
+            "R3",
+            "R3",
+            "N2",
+            "N2",
+            "N2",
+            "N2",
+            "N2"
+          ],
+          "kept": 70
+        }
+      },
+      "all": {
+        "average": {
+          "guarantee_sum": 10,
+          "mean": "5/2",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            4,
+            6
+          ],
+          "all_misses": [
+            "R3",
+            "R3",
+            "N2",
+            "N2",
+            "N2",
+            "N2",
+            "N2"
+          ],
+          "kept": 91
+        },
+        "strict": {
+          "guarantee_sum": 10,
+          "mean": "5/2",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            4,
+            6
+          ],
+          "all_misses": [
+            "R3",
+            "R3",
+            "N2",
+            "N2",
+            "N2",
+            "N2",
+            "N2"
+          ],
+          "kept": 91
+        }
+      }
+    },
+    "24": {
+      "no_read": {
+        "average": {
+          "guarantee_sum": 7,
+          "mean": "7/4",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            7
+          ],
+          "all_misses": [
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 15
+        },
+        "strict": {
+          "guarantee_sum": 4,
+          "mean": "1",
+          "floor": 1,
+          "per_setting": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "all_misses": [
+            "N0",
+            "N0",
+            "N1",
+            "N1",
+            "N2",
+            "N2",
+            "N3",
+            "N3"
+          ],
+          "kept": 15
+        }
+      },
+      "read": {
+        "average": {
+          "guarantee_sum": 10,
+          "mean": "5/2",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            4,
+            6
+          ],
+          "all_misses": [
+            "R3",
+            "R3",
+            "N2",
+            "N2",
+            "N2",
+            "N2",
+            "N2"
+          ],
+          "kept": 86
+        },
+        "strict": {
+          "guarantee_sum": 4,
+          "mean": "1",
+          "floor": 1,
+          "per_setting": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "all_misses": [
+            "N0",
+            "N0",
+            "N1",
+            "N1",
+            "N2",
+            "N2",
+            "N3",
+            "N3"
+          ],
+          "kept": 86
+        }
+      },
+      "all": {
+        "average": {
+          "guarantee_sum": 11,
+          "mean": "11/4",
+          "floor": 0,
+          "per_setting": [
+            0,
+            2,
+            3,
+            6
+          ],
+          "all_misses": [
+            "R3",
+            "R3",
+            "L2",
+            "N1",
+            "N1",
+            "N1"
+          ],
+          "kept": 126
+        },
+        "strict": {
+          "guarantee_sum": 4,
+          "mean": "1",
+          "floor": 1,
+          "per_setting": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "all_misses": [
+            "N0",
+            "N0",
+            "N1",
+            "N1",
+            "N2",
+            "N2",
+            "N3",
+            "N3"
+          ],
+          "kept": 126
+        }
+      }
+    },
+    "25": {
+      "no_read": {
+        "average": {
+          "guarantee_sum": 7,
+          "mean": "7/4",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            7
+          ],
+          "all_misses": [
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 15
+        },
+        "strict": {
+          "guarantee_sum": 4,
+          "mean": "1",
+          "floor": 1,
+          "per_setting": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "all_misses": [
+            "N0",
+            "N0",
+            "N1",
+            "N1",
+            "N2",
+            "N2",
+            "N3",
+            "N3"
+          ],
+          "kept": 15
+        }
+      },
+      "read": {
+        "average": {
+          "guarantee_sum": 12,
+          "mean": "3",
+          "floor": 0,
+          "per_setting": [
+            0,
+            2,
+            4,
+            6
+          ],
+          "all_misses": [
+            "R3",
+            "R3",
+            "R2",
+            "R2",
+            "N1",
+            "N1",
+            "N1"
+          ],
+          "kept": 96
+        },
+        "strict": {
+          "guarantee_sum": 4,
+          "mean": "1",
+          "floor": 1,
+          "per_setting": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "all_misses": [
+            "N3",
+            "R3",
+            "N0",
+            "N0",
+            "N1",
+            "N1",
+            "N2",
+            "N2"
+          ],
+          "kept": 96
+        }
+      },
+      "all": {
+        "average": {
+          "guarantee_sum": 12,
+          "mean": "3",
+          "floor": 0,
+          "per_setting": [
+            0,
+            2,
+            4,
+            6
+          ],
+          "all_misses": [
+            "R3",
+            "R3",
+            "R2",
+            "R2",
+            "N1",
+            "N1",
+            "N1"
+          ],
+          "kept": 155
+        },
+        "strict": {
+          "guarantee_sum": 9,
+          "mean": "9/4",
+          "floor": 1,
+          "per_setting": [
+            1,
+            1,
+            1,
+            6
+          ],
+          "all_misses": [
+            "L3",
+            "N0",
+            "N0",
+            "N1",
+            "N1",
+            "N2",
+            "N2"
+          ],
+          "kept": 155
+        }
+      }
+    },
+    "26": {
+      "no_read": {
+        "average": {
+          "guarantee_sum": 7,
+          "mean": "7/4",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            7
+          ],
+          "all_misses": [
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 15
+        },
+        "strict": {
+          "guarantee_sum": 4,
+          "mean": "1",
+          "floor": 1,
+          "per_setting": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "all_misses": [
+            "N0",
+            "N0",
+            "N1",
+            "N1",
+            "N2",
+            "N2",
+            "N3",
+            "N3"
+          ],
+          "kept": 15
+        }
+      },
+      "read": {
+        "average": {
+          "guarantee_sum": 13,
+          "mean": "13/4",
+          "floor": 0,
+          "per_setting": [
+            0,
+            2,
+            4,
+            7
+          ],
+          "all_misses": [
+            "R3",
+            "R3",
+            "R2",
+            "R2",
+            "N1",
+            "N1",
+            "N1"
+          ],
+          "kept": 115
+        },
+        "strict": {
+          "guarantee_sum": 10,
+          "mean": "5/2",
+          "floor": 1,
+          "per_setting": [
+            1,
+            1,
+            1,
+            7
+          ],
+          "all_misses": [
+            "R3",
+            "R3",
+            "N0",
+            "N0",
+            "N1",
+            "N1",
+            "N2",
+            "N2"
+          ],
+          "kept": 115
+        }
+      },
+      "all": {
+        "average": {
+          "guarantee_sum": 13,
+          "mean": "13/4",
+          "floor": 0,
+          "per_setting": [
+            0,
+            3,
+            4,
+            6
+          ],
+          "all_misses": [
+            "L3",
+            "L2",
+            "N1",
+            "N1",
+            "N1",
+            "N1"
+          ],
+          "kept": 173
+        },
+        "strict": {
+          "guarantee_sum": 12,
+          "mean": "3",
+          "floor": 1,
+          "per_setting": [
+            1,
+            1,
+            4,
+            6
+          ],
+          "all_misses": [
+            "L3",
+            "L2",
+            "N0",
+            "N0",
+            "N1",
+            "N1"
+          ],
+          "kept": 173
+        }
+      }
+    },
+    "27": {
+      "no_read": {
+        "average": {
+          "guarantee_sum": 8,
+          "mean": "2",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            8
+          ],
+          "all_misses": [
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 18
+        },
+        "strict": {
+          "guarantee_sum": 5,
+          "mean": "5/4",
+          "floor": 1,
+          "per_setting": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "all_misses": [
+            "N0",
+            "N0",
+            "N1",
+            "N1",
+            "N2",
+            "N2",
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 18
+        }
+      },
+      "read": {
+        "average": {
+          "guarantee_sum": 13,
+          "mean": "13/4",
+          "floor": 0,
+          "per_setting": [
+            0,
+            2,
+            4,
+            7
+          ],
+          "all_misses": [
+            "R3",
+            "R3",
+            "R2",
+            "R2",
+            "R1",
+            "R1",
+            "N0"
+          ],
+          "kept": 122
+        },
+        "strict": {
+          "guarantee_sum": 10,
+          "mean": "5/2",
+          "floor": 1,
+          "per_setting": [
+            1,
+            1,
+            1,
+            7
+          ],
+          "all_misses": [
+            "R3",
+            "R3",
+            "N2",
+            "R2",
+            "N0",
+            "N0",
+            "N1",
+            "N1"
+          ],
+          "kept": 122
+        }
+      },
+      "all": {
+        "average": {
+          "guarantee_sum": 14,
+          "mean": "7/2",
+          "floor": 0,
+          "per_setting": [
+            0,
+            3,
+            4,
+            7
+          ],
+          "all_misses": [
+            "R3",
+            "R3",
+            "L2",
+            "N1",
+            "N1",
+            "N1",
+            "N1"
+          ],
+          "kept": 177
+        },
+        "strict": {
+          "guarantee_sum": 13,
+          "mean": "13/4",
+          "floor": 1,
+          "per_setting": [
+            1,
+            1,
+            4,
+            7
+          ],
+          "all_misses": [
+            "R3",
+            "R3",
+            "L2",
+            "N0",
+            "N0",
+            "N1",
+            "N1"
+          ],
+          "kept": 177
+        }
+      }
+    },
+    "28": {
+      "no_read": {
+        "average": {
+          "guarantee_sum": 8,
+          "mean": "2",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            8
+          ],
+          "all_misses": [
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 18
+        },
+        "strict": {
+          "guarantee_sum": 5,
+          "mean": "5/4",
+          "floor": 1,
+          "per_setting": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "all_misses": [
+            "N0",
+            "N0",
+            "N1",
+            "N1",
+            "N2",
+            "N2",
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 18
+        }
+      },
+      "read": {
+        "average": {
+          "guarantee_sum": 15,
+          "mean": "15/4",
+          "floor": 0,
+          "per_setting": [
+            0,
+            3,
+            5,
+            7
+          ],
+          "all_misses": [
+            "R3",
+            "R3",
+            "R2",
+            "R2",
+            "N1",
+            "N1",
+            "N1",
+            "N1"
+          ],
+          "kept": 146
+        },
+        "strict": {
+          "guarantee_sum": 14,
+          "mean": "7/2",
+          "floor": 1,
+          "per_setting": [
+            1,
+            1,
+            5,
+            7
+          ],
+          "all_misses": [
+            "R3",
+            "R3",
+            "R2",
+            "R2",
+            "N0",
+            "N0",
+            "N1",
+            "N1"
+          ],
+          "kept": 146
+        }
+      },
+      "all": {
+        "average": {
+          "guarantee_sum": 15,
+          "mean": "15/4",
+          "floor": 1,
+          "per_setting": [
+            1,
+            2,
+            5,
+            7
+          ],
+          "all_misses": [
+            "L3",
+            "R2",
+            "R2",
+            "L1",
+            "N0",
+            "N0"
+          ],
+          "kept": 232
+        },
+        "strict": {
+          "guarantee_sum": 15,
+          "mean": "15/4",
+          "floor": 1,
+          "per_setting": [
+            1,
+            2,
+            5,
+            7
+          ],
+          "all_misses": [
+            "L3",
+            "R2",
+            "R2",
+            "L1",
+            "N0",
+            "N0"
+          ],
+          "kept": 232
+        }
+      }
+    },
+    "29": {
+      "no_read": {
+        "average": {
+          "guarantee_sum": 8,
+          "mean": "2",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            8
+          ],
+          "all_misses": [
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 18
+        },
+        "strict": {
+          "guarantee_sum": 5,
+          "mean": "5/4",
+          "floor": 1,
+          "per_setting": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "all_misses": [
+            "N0",
+            "N0",
+            "N1",
+            "N1",
+            "N2",
+            "N2",
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 18
+        }
+      },
+      "read": {
+        "average": {
+          "guarantee_sum": 16,
+          "mean": "4",
+          "floor": 0,
+          "per_setting": [
+            0,
+            3,
+            5,
+            8
+          ],
+          "all_misses": [
+            "R3",
+            "R3",
+            "R2",
+            "R2",
+            "N1",
+            "N1",
+            "N1",
+            "N1"
+          ],
+          "kept": 168
+        },
+        "strict": {
+          "guarantee_sum": 15,
+          "mean": "15/4",
+          "floor": 1,
+          "per_setting": [
+            1,
+            1,
+            5,
+            8
+          ],
+          "all_misses": [
+            "R3",
+            "R3",
+            "R2",
+            "R2",
+            "N1",
+            "R1",
+            "N0",
+            "N0"
+          ],
+          "kept": 168
+        }
+      },
+      "all": {
+        "average": {
+          "guarantee_sum": 16,
+          "mean": "4",
+          "floor": 1,
+          "per_setting": [
+            1,
+            3,
+            5,
+            7
+          ],
+          "all_misses": [
+            "L3",
+            "R2",
+            "R2",
+            "R1",
+            "R1",
+            "N0",
+            "N0"
+          ],
+          "kept": 268
+        },
+        "strict": {
+          "guarantee_sum": 16,
+          "mean": "4",
+          "floor": 1,
+          "per_setting": [
+            1,
+            3,
+            5,
+            7
+          ],
+          "all_misses": [
+            "L3",
+            "R2",
+            "R2",
+            "R1",
+            "R1",
+            "N0",
+            "N0"
+          ],
+          "kept": 268
+        }
+      }
+    },
+    "30": {
+      "no_read": {
+        "average": {
+          "guarantee_sum": 9,
+          "mean": "9/4",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            9
+          ],
+          "all_misses": [
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 23
+        },
+        "strict": {
+          "guarantee_sum": 6,
+          "mean": "3/2",
+          "floor": 1,
+          "per_setting": [
+            1,
+            1,
+            1,
+            3
+          ],
+          "all_misses": [
+            "N0",
+            "N0",
+            "N1",
+            "N1",
+            "N2",
+            "N2",
+            "N3",
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 23
+        }
+      },
+      "read": {
+        "average": {
+          "guarantee_sum": 17,
+          "mean": "17/4",
+          "floor": 1,
+          "per_setting": [
+            1,
+            3,
+            5,
+            8
+          ],
+          "all_misses": [
+            "R3",
+            "R3",
+            "R2",
+            "R2",
+            "R1",
+            "R1",
+            "N0",
+            "N0"
+          ],
+          "kept": 163
+        },
+        "strict": {
+          "guarantee_sum": 17,
+          "mean": "17/4",
+          "floor": 1,
+          "per_setting": [
+            1,
+            3,
+            5,
+            8
+          ],
+          "all_misses": [
+            "R3",
+            "R3",
+            "R2",
+            "R2",
+            "R1",
+            "R1",
+            "N0",
+            "N0"
+          ],
+          "kept": 163
+        }
+      },
+      "all": {
+        "average": {
+          "guarantee_sum": 17,
+          "mean": "17/4",
+          "floor": 2,
+          "per_setting": [
+            2,
+            3,
+            5,
+            7
+          ],
+          "all_misses": [
+            "L3",
+            "L2",
+            "L1",
+            "N0",
+            "N0",
+            "N0"
+          ],
+          "kept": 247
+        },
+        "strict": {
+          "guarantee_sum": 17,
+          "mean": "17/4",
+          "floor": 2,
+          "per_setting": [
+            2,
+            3,
+            5,
+            7
+          ],
+          "all_misses": [
+            "L3",
+            "L2",
+            "L1",
+            "N0",
+            "N0",
+            "N0"
+          ],
+          "kept": 247
+        }
+      }
+    },
+    "31": {
+      "no_read": {
+        "average": {
+          "guarantee_sum": 9,
+          "mean": "9/4",
+          "floor": 0,
+          "per_setting": [
+            0,
+            0,
+            0,
+            9
+          ],
+          "all_misses": [
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 23
+        },
+        "strict": {
+          "guarantee_sum": 6,
+          "mean": "3/2",
+          "floor": 1,
+          "per_setting": [
+            1,
+            1,
+            1,
+            3
+          ],
+          "all_misses": [
+            "N0",
+            "N0",
+            "N1",
+            "N1",
+            "N2",
+            "N2",
+            "N3",
+            "N3",
+            "N3",
+            "N3"
+          ],
+          "kept": 23
+        }
+      },
+      "read": {
+        "average": {
+          "guarantee_sum": 18,
+          "mean": "9/2",
+          "floor": 1,
+          "per_setting": [
+            1,
+            3,
+            6,
+            8
+          ],
+          "all_misses": [
+            "R3",
+            "R3",
+            "R2",
+            "R2",
+            "R1",
+            "R1",
+            "N0",
+            "N0"
+          ],
+          "kept": 136
+        },
+        "strict": {
+          "guarantee_sum": 18,
+          "mean": "9/2",
+          "floor": 1,
+          "per_setting": [
+            1,
+            3,
+            6,
+            8
+          ],
+          "all_misses": [
+            "R3",
+            "R3",
+            "R2",
+            "R2",
+            "R1",
+            "R1",
+            "N0",
+            "N0"
+          ],
+          "kept": 136
+        }
+      },
+      "all": {
+        "average": {
+          "guarantee_sum": 19,
+          "mean": "19/4",
+          "floor": 2,
+          "per_setting": [
+            2,
+            3,
+            6,
+            8
+          ],
+          "all_misses": [
+            "L3",
+            "R2",
+            "R2",
+            "L1",
+            "N0",
+            "N0",
+            "N0"
+          ],
+          "kept": 224
+        },
+        "strict": {
+          "guarantee_sum": 19,
+          "mean": "19/4",
+          "floor": 2,
+          "per_setting": [
+            2,
+            3,
+            6,
+            8
+          ],
+          "all_misses": [
+            "L3",
+            "R2",
+            "R2",
+            "L1",
+            "N0",
+            "N0",
+            "N0"
+          ],
+          "kept": 224
+        }
+      }
+    }
+  },
+  "T31_feedback_caps": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    7
+  ],
+  "T31_closure_caps": [
+    0,
+    1,
+    2,
+    5
+  ],
+  "T31_guarantee_sums": [
+    [
+      9,
+      9,
+      9,
+      9
+    ],
+    [
+      9,
+      15,
+      15,
+      15
+    ],
+    [
+      14,
+      15,
+      17,
+      17
+    ],
+    [
+      14,
+      18,
+      18,
+      18
+    ],
+    [
+      18,
+      18,
+      19,
+      19
+    ],
+    [
+      18,
+      18,
+      19,
+      19
+    ]
+  ],
+  "enumerated_short": {
+    "0": 1,
+    "1": 1,
+    "2": 1,
+    "3": 4,
+    "4": 8,
+    "5": 8,
+    "6": 24,
+    "7": 56,
+    "8": 72,
+    "9": 148,
+    "10": 368,
+    "11": 576,
+    "12": 1008,
+    "13": 2384,
+    "14": 4288
+  },
+  "independent_front_checks": 2085
+}

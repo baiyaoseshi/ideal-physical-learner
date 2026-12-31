@@ -1,0 +1,72 @@
+{
+  "units": "kBT, nat, correlation time",
+  "subdivision": [
+    {
+      "pieces": 1,
+      "shared": 0.18571176252186705,
+      "renewed": 0.18571176252186705
+    },
+    {
+      "pieces": 3,
+      "shared": 0.18571176252186705,
+      "renewed": 0.060201208638645344
+    },
+    {
+      "pieces": 30,
+      "shared": 0.18571176252186705,
+      "renewed": 0.006000200012000858
+    }
+  ],
+  "hidden_fair_bit_example": 0.36806420716849714,
+  "equilibrium_mismatch": 0.5108256237659907,
+  "truth_record": 0.19274475702175747,
+  "full_source_record": 0.3163770193035085,
+  "static_write_bound_activity_1": 0.3784565195436245,
+  "steady_bound_unit_activity_rate": 0.6016000708578342,
+  "sensor60_stationary": {
+    "channels": {
+      "truth": {
+        "activity": 0.5,
+        "work": 0.0,
+        "entropy_production": 0.8788898309344877
+      },
+      "sensor": {
+        "activity": 0.5,
+        "work": 1.7577796618689756,
+        "entropy_production": 1.6086061368302302
+      },
+      "memory": {
+        "activity": 2.0,
+        "work": 0.8720249140350814,
+        "entropy_production": 0.14230860813933888
+      }
+    },
+    "exact_stationarity": true,
+    "loss_rate": 0.7297163058957424,
+    "net_power": 2.629804575904057,
+    "entropy_production_rate": 2.629804575904057
+  },
+  "parts": [
+    "source_work",
+    "truth_record_change",
+    "hidden_change",
+    "source_induced_loss",
+    "machine_entropy_production"
+  ],
+  "launch_time": 0.3506369473298746,
+  "launch": [
+    0.6163424947162767,
+    0.19274475702175747,
+    0.123632262281751,
+    0.07641975630534735,
+    0.6619869232463942
+  ],
+  "maintain_one_time": [
+    1.7577796618689756,
+    0,
+    0,
+    0.7297163058957424,
+    0.14230860813933888
+  ],
+  "combined": 4.300930769475584
+}

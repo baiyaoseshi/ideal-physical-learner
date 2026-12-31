@@ -1,0 +1,34 @@
+{
+  "K24_cases": 12,
+  "K24_totals": {
+    "D": {
+      "none": "108",
+      "F": "138",
+      "G": "138",
+      "FG": "198"
+    },
+    "P": {
+      "none": "108",
+      "F": "138",
+      "G": "3933/32",
+      "FG": "1353/8"
+    },
+    "U": {
+      "none": "84",
+      "F": "115",
+      "G": "189/2",
+      "FG": "140"
+    }
+  },
+  "unloading_books": 162,
+  "probability_trees": 32,
+  "numerical_experiment": {
+    "seed": 952412,
+    "campaigns": 100000,
+    "trials_per_campaign": 198,
+    "observed_mean": 169.12293,
+    "se": 0.1042315631178963,
+    "exact_variance": "69531/64",
+    "exact_mean": "1353/8"
+  }
+}

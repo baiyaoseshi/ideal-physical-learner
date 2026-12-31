@@ -1,0 +1,16 @@
+# Local Python environments and regenerated data
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+generated/
+src/spin_*.json
+!src/spin_fixed58.json
+!src/spin_theory70.json
+.pytest_cache/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.env
+.env.*

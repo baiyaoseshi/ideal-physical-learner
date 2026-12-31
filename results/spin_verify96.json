@@ -1,0 +1,742 @@
+{
+  "exact": {
+    "D": {
+      "1": {
+        "blind": {
+          "mean": "108",
+          "variance": "3888",
+          "batches": "24",
+          "cal": "0",
+          "read": "0",
+          "ticks": "291",
+          "energy": "507",
+          "failures": "108",
+          "paths": 4,
+          "states": 1
+        },
+        "cal": {
+          "mean": "198",
+          "variance": "0",
+          "batches": "22",
+          "cal": "2",
+          "read": "0",
+          "ticks": "291",
+          "energy": "507",
+          "failures": "0",
+          "paths": 4,
+          "states": 7
+        },
+        "live": {
+          "mean": "387/2",
+          "variance": "27/4",
+          "batches": "22",
+          "cal": "0",
+          "read": "2",
+          "ticks": "291",
+          "energy": "507",
+          "failures": "9/2",
+          "paths": 4,
+          "states": 5
+        },
+        "both": {
+          "mean": "198",
+          "variance": "0",
+          "batches": "22",
+          "cal": "2",
+          "read": "0",
+          "ticks": "291",
+          "energy": "507",
+          "failures": "0",
+          "paths": 4,
+          "states": 7
+        },
+        "once": {
+          "mean": "387/2",
+          "variance": "27/4",
+          "batches": "22",
+          "cal": "0",
+          "read": "2",
+          "ticks": "291",
+          "energy": "507",
+          "failures": "9/2",
+          "paths": 4,
+          "states": 5
+        }
+      },
+      "2": {
+        "blind": {
+          "mean": "108",
+          "variance": "3888",
+          "batches": "24",
+          "cal": "0",
+          "read": "0",
+          "ticks": "291",
+          "energy": "507",
+          "failures": "108",
+          "paths": 4,
+          "states": 1
+        },
+        "cal": {
+          "mean": "198",
+          "variance": "0",
+          "batches": "22",
+          "cal": "2",
+          "read": "0",
+          "ticks": "291",
+          "energy": "507",
+          "failures": "0",
+          "paths": 4,
+          "states": 7
+        },
+        "live": {
+          "mean": "405/2",
+          "variance": "27/4",
+          "batches": "23",
+          "cal": "0",
+          "read": "2",
+          "ticks": "291",
+          "energy": "506",
+          "failures": "9/2",
+          "paths": 4,
+          "states": 5
+        },
+        "both": {
+          "mean": "405/2",
+          "variance": "27/4",
+          "batches": "23",
+          "cal": "0",
+          "read": "2",
+          "ticks": "291",
+          "energy": "506",
+          "failures": "9/2",
+          "paths": 4,
+          "states": 5
+        },
+        "once": {
+          "mean": "405/2",
+          "variance": "27/4",
+          "batches": "23",
+          "cal": "0",
+          "read": "2",
+          "ticks": "291",
+          "energy": "506",
+          "failures": "9/2",
+          "paths": 4,
+          "states": 5
+        }
+      },
+      "3": {
+        "blind": {
+          "mean": "108",
+          "variance": "3888",
+          "batches": "24",
+          "cal": "0",
+          "read": "0",
+          "ticks": "291",
+          "energy": "507",
+          "failures": "108",
+          "paths": 4,
+          "states": 1
+        },
+        "cal": {
+          "mean": "198",
+          "variance": "0",
+          "batches": "22",
+          "cal": "2",
+          "read": "0",
+          "ticks": "291",
+          "energy": "507",
+          "failures": "0",
+          "paths": 4,
+          "states": 7
+        },
+        "live": {
+          "mean": "405/2",
+          "variance": "27/4",
+          "batches": "23",
+          "cal": "0",
+          "read": "2",
+          "ticks": "287",
+          "energy": "500",
+          "failures": "9/2",
+          "paths": 4,
+          "states": 5
+        },
+        "both": {
+          "mean": "405/2",
+          "variance": "27/4",
+          "batches": "23",
+          "cal": "0",
+          "read": "2",
+          "ticks": "287",
+          "energy": "500",
+          "failures": "9/2",
+          "paths": 4,
+          "states": 5
+        },
+        "once": {
+          "mean": "405/2",
+          "variance": "27/4",
+          "batches": "23",
+          "cal": "0",
+          "read": "2",
+          "ticks": "287",
+          "energy": "500",
+          "failures": "9/2",
+          "paths": 4,
+          "states": 5
+        }
+      },
+      "4": {
+        "blind": {
+          "mean": "108",
+          "variance": "3888",
+          "batches": "24",
+          "cal": "0",
+          "read": "0",
+          "ticks": "291",
+          "energy": "507",
+          "failures": "108",
+          "paths": 4,
+          "states": 1
+        },
+        "cal": {
+          "mean": "198",
+          "variance": "0",
+          "batches": "22",
+          "cal": "2",
+          "read": "0",
+          "ticks": "291",
+          "energy": "507",
+          "failures": "0",
+          "paths": 4,
+          "states": 7
+        },
+        "live": {
+          "mean": "405/2",
+          "variance": "27/4",
+          "batches": "23",
+          "cal": "0",
+          "read": "2",
+          "ticks": "285",
+          "energy": "496",
+          "failures": "9/2",
+          "paths": 4,
+          "states": 5
+        },
+        "both": {
+          "mean": "405/2",
+          "variance": "27/4",
+          "batches": "23",
+          "cal": "0",
+          "read": "2",
+          "ticks": "285",
+          "energy": "496",
+          "failures": "9/2",
+          "paths": 4,
+          "states": 5
+        },
+        "once": {
+          "mean": "405/2",
+          "variance": "27/4",
+          "batches": "23",
+          "cal": "0",
+          "read": "2",
+          "ticks": "285",
+          "energy": "496",
+          "failures": "9/2",
+          "paths": 4,
+          "states": 5
+        }
+      },
+      "6": {
+        "blind": {
+          "mean": "108",
+          "variance": "3888",
+          "batches": "24",
+          "cal": "0",
+          "read": "0",
+          "ticks": "291",
+          "energy": "507",
+          "failures": "108",
+          "paths": 4,
+          "states": 1
+        },
+        "cal": {
+          "mean": "198",
+          "variance": "0",
+          "batches": "22",
+          "cal": "2",
+          "read": "0",
+          "ticks": "291",
+          "energy": "507",
+          "failures": "0",
+          "paths": 4,
+          "states": 7
+        },
+        "live": {
+          "mean": "405/2",
+          "variance": "27/4",
+          "batches": "23",
+          "cal": "0",
+          "read": "2",
+          "ticks": "283",
+          "energy": "492",
+          "failures": "9/2",
+          "paths": 4,
+          "states": 5
+        },
+        "both": {
+          "mean": "405/2",
+          "variance": "27/4",
+          "batches": "23",
+          "cal": "0",
+          "read": "2",
+          "ticks": "283",
+          "energy": "492",
+          "failures": "9/2",
+          "paths": 4,
+          "states": 5
+        },
+        "once": {
+          "mean": "405/2",
+          "variance": "27/4",
+          "batches": "23",
+          "cal": "0",
+          "read": "2",
+          "ticks": "283",
+          "energy": "492",
+          "failures": "9/2",
+          "paths": 4,
+          "states": 5
+        }
+      }
+    },
+    "P": {
+      "1": {
+        "blind": {
+          "mean": "108",
+          "variance": "11079/4",
+          "batches": "24",
+          "cal": "0",
+          "read": "0",
+          "ticks": "291",
+          "energy": "507",
+          "failures": "108",
+          "paths": 4,
+          "states": 1
+        },
+        "cal": {
+          "mean": "1353/8",
+          "variance": "69531/64",
+          "batches": "22",
+          "cal": "2",
+          "read": "0",
+          "ticks": "291",
+          "energy": "507",
+          "failures": "231/8",
+          "paths": 8,
+          "states": 7
+        },
+        "live": {
+          "mean": "2655/16",
+          "variance": "254967/256",
+          "batches": "22",
+          "cal": "0",
+          "read": "2",
+          "ticks": "291",
+          "energy": "507",
+          "failures": "513/16",
+          "paths": 8,
+          "states": 5
+        },
+        "both": {
+          "mean": "1353/8",
+          "variance": "69531/64",
+          "batches": "22",
+          "cal": "2",
+          "read": "0",
+          "ticks": "291",
+          "energy": "507",
+          "failures": "231/8",
+          "paths": 8,
+          "states": 7
+        },
+        "once": {
+          "mean": "2655/16",
+          "variance": "254967/256",
+          "batches": "22",
+          "cal": "0",
+          "read": "2",
+          "ticks": "291",
+          "energy": "507",
+          "failures": "513/16",
+          "paths": 8,
+          "states": 5
+        }
+      },
+      "2": {
+        "blind": {
+          "mean": "108",
+          "variance": "11079/4",
+          "batches": "24",
+          "cal": "0",
+          "read": "0",
+          "ticks": "291",
+          "energy": "507",
+          "failures": "108",
+          "paths": 4,
+          "states": 1
+        },
+        "cal": {
+          "mean": "1353/8",
+          "variance": "69531/64",
+          "batches": "22",
+          "cal": "2",
+          "read": "0",
+          "ticks": "291",
+          "energy": "507",
+          "failures": "231/8",
+          "paths": 8,
+          "states": 7
+        },
+        "live": {
+          "mean": "88929/512",
+          "variance": "101306175/262144",
+          "batches": "22",
+          "cal": "0",
+          "read": "4",
+          "ticks": "291",
+          "energy": "505",
+          "failures": "12447/512",
+          "paths": 32,
+          "states": 9
+        },
+        "both": {
+          "mean": "91449699/524288",
+          "variance": "64449274160055/274877906944",
+          "batches": "711817/32768",
+          "cal": "1",
+          "read": "83351/32768",
+          "ticks": "4766715/16384",
+          "energy": "16568099/32768",
+          "failures": "11051949/524288",
+          "paths": 120,
+          "states": 25
+        },
+        "once": {
+          "mean": "88929/512",
+          "variance": "101306175/262144",
+          "batches": "22",
+          "cal": "0",
+          "read": "4",
+          "ticks": "291",
+          "energy": "505",
+          "failures": "12447/512",
+          "paths": 32,
+          "states": 9
+        }
+      },
+      "3": {
+        "blind": {
+          "mean": "108",
+          "variance": "11079/4",
+          "batches": "24",
+          "cal": "0",
+          "read": "0",
+          "ticks": "291",
+          "energy": "507",
+          "failures": "108",
+          "paths": 4,
+          "states": 1
+        },
+        "cal": {
+          "mean": "1353/8",
+          "variance": "69531/64",
+          "batches": "22",
+          "cal": "2",
+          "read": "0",
+          "ticks": "291",
+          "energy": "507",
+          "failures": "231/8",
+          "paths": 8,
+          "states": 7
+        },
+        "live": {
+          "mean": "742647/4096",
+          "variance": "4536101295/16777216",
+          "batches": "729/32",
+          "cal": "0",
+          "read": "117/32",
+          "ticks": "291",
+          "energy": "507",
+          "failures": "97161/4096",
+          "paths": 72,
+          "states": 15
+        },
+        "both": {
+          "mean": "742647/4096",
+          "variance": "4536101295/16777216",
+          "batches": "729/32",
+          "cal": "0",
+          "read": "117/32",
+          "ticks": "291",
+          "energy": "507",
+          "failures": "97161/4096",
+          "paths": 72,
+          "states": 15
+        },
+        "once": {
+          "mean": "5774805/32768",
+          "variance": "172086693063/1073741824",
+          "batches": "22",
+          "cal": "0",
+          "read": "6",
+          "ticks": "291",
+          "energy": "507",
+          "failures": "713259/32768",
+          "paths": 128,
+          "states": 13
+        }
+      },
+      "4": {
+        "blind": {
+          "mean": "108",
+          "variance": "11079/4",
+          "batches": "24",
+          "cal": "0",
+          "read": "0",
+          "ticks": "291",
+          "energy": "507",
+          "failures": "108",
+          "paths": 4,
+          "states": 1
+        },
+        "cal": {
+          "mean": "1353/8",
+          "variance": "69531/64",
+          "batches": "22",
+          "cal": "2",
+          "read": "0",
+          "ticks": "291",
+          "energy": "507",
+          "failures": "231/8",
+          "paths": 8,
+          "states": 7
+        },
+        "live": {
+          "mean": "95651625/524288",
+          "variance": "28985914669935/274877906944",
+          "batches": "1451/64",
+          "cal": "0",
+          "read": "85/16",
+          "ticks": "291",
+          "energy": "32363/64",
+          "failures": "11327703/524288",
+          "paths": 392,
+          "states": 21
+        },
+        "both": {
+          "mean": "95651625/524288",
+          "variance": "28985914669935/274877906944",
+          "batches": "1451/64",
+          "cal": "0",
+          "read": "85/16",
+          "ticks": "291",
+          "energy": "32363/64",
+          "failures": "11327703/524288",
+          "paths": 392,
+          "states": 21
+        },
+        "once": {
+          "mean": "46527/256",
+          "variance": "27716223/65536",
+          "batches": "23",
+          "cal": "0",
+          "read": "4",
+          "ticks": "291",
+          "energy": "506",
+          "failures": "6465/256",
+          "paths": 32,
+          "states": 9
+        }
+      },
+      "6": {
+        "blind": {
+          "mean": "108",
+          "variance": "11079/4",
+          "batches": "24",
+          "cal": "0",
+          "read": "0",
+          "ticks": "291",
+          "energy": "507",
+          "failures": "108",
+          "paths": 4,
+          "states": 1
+        },
+        "cal": {
+          "mean": "1353/8",
+          "variance": "69531/64",
+          "batches": "22",
+          "cal": "2",
+          "read": "0",
+          "ticks": "291",
+          "energy": "507",
+          "failures": "231/8",
+          "paths": 8,
+          "states": 7
+        },
+        "live": {
+          "mean": "3021387/16384",
+          "variance": "46889659911/268435456",
+          "batches": "23",
+          "cal": "0",
+          "read": "6",
+          "ticks": "291",
+          "energy": "504",
+          "failures": "370101/16384",
+          "paths": 128,
+          "states": 13
+        },
+        "both": {
+          "mean": "3021387/16384",
+          "variance": "46889659911/268435456",
+          "batches": "23",
+          "cal": "0",
+          "read": "6",
+          "ticks": "291",
+          "energy": "504",
+          "failures": "370101/16384",
+          "paths": 128,
+          "states": 13
+        },
+        "once": {
+          "mean": "3021387/16384",
+          "variance": "46889659911/268435456",
+          "batches": "23",
+          "cal": "0",
+          "read": "6",
+          "ticks": "291",
+          "energy": "504",
+          "failures": "370101/16384",
+          "paths": 128,
+          "states": 13
+        }
+      }
+    }
+  },
+  "ports": {
+    "A": {
+      "D": {
+        "mean": "273/2",
+        "variance": "18243/4",
+        "batches": "23",
+        "cal": "0",
+        "read": "1",
+        "ticks": "283",
+        "energy": "493",
+        "failures": "141/2",
+        "paths": 4,
+        "states": 3
+      },
+      "P": {
+        "mean": "273/2",
+        "variance": "5163/2",
+        "batches": "23",
+        "cal": "0",
+        "read": "1",
+        "ticks": "283",
+        "energy": "493",
+        "failures": "141/2",
+        "paths": 4,
+        "states": 3
+      }
+    },
+    "B": {
+      "D": {
+        "mean": "273/2",
+        "variance": "18243/4",
+        "batches": "23",
+        "cal": "0",
+        "read": "1",
+        "ticks": "283",
+        "energy": "493",
+        "failures": "141/2",
+        "paths": 4,
+        "states": 3
+      },
+      "P": {
+        "mean": "64575/512",
+        "variance": "912834687/262144",
+        "batches": "23",
+        "cal": "0",
+        "read": "3",
+        "ticks": "291",
+        "energy": "507",
+        "failures": "41409/512",
+        "paths": 32,
+        "states": 5
+      }
+    },
+    "BC": {
+      "D": {
+        "mean": "405/2",
+        "variance": "27/4",
+        "batches": "23",
+        "cal": "0",
+        "read": "2",
+        "ticks": "287",
+        "energy": "500",
+        "failures": "9/2",
+        "paths": 4,
+        "states": 5
+      },
+      "P": {
+        "mean": "178723647/1048576",
+        "variance": "637826741806719/1099511627776",
+        "batches": "1435667/65536",
+        "cal": "0",
+        "read": "399341/65536",
+        "ticks": "2377747/8192",
+        "energy": "16570501/32768",
+        "failures": "28012401/1048576",
+        "paths": 336,
+        "states": 34
+      }
+    },
+    "AB": {
+      "D": {
+        "mean": "405/2",
+        "variance": "27/4",
+        "batches": "23",
+        "cal": "0",
+        "read": "2",
+        "ticks": "287",
+        "energy": "500",
+        "failures": "9/2",
+        "paths": 4,
+        "states": 5
+      },
+      "P": {
+        "mean": "742647/4096",
+        "variance": "4536101295/16777216",
+        "batches": "729/32",
+        "cal": "0",
+        "read": "117/32",
+        "ticks": "291",
+        "energy": "507",
+        "failures": "97161/4096",
+        "paths": 72,
+        "states": 15
+      }
+    }
+  },
+  "numerical": {
+    "seed": 962412,
+    "campaigns": 200000,
+    "mean": 181.358255,
+    "conflict": 0.217405,
+    "standard_error": 0.036593500614129706,
+    "pair_rate": 0.97521
+  }
+}

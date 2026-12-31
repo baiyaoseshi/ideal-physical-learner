@@ -1,0 +1,263 @@
+{
+  "rotor": {
+    "worlds": 8,
+    "nonempty_masks": 255,
+    "sample_classes": {
+      "alias": 30,
+      "unique": 225
+    },
+    "margin_in_turns": "5/64"
+  },
+  "linear_rank": {
+    "designs": 128,
+    "rank_deficient": 35,
+    "spanning": 93
+  },
+  "finite_probe": {
+    "parked_margin": "3/4",
+    "moving_margin": "11/8"
+  },
+  "binary_jump": {
+    "thresholds": {
+      "4/5": {
+        "transitions": 39,
+        "readings": 40,
+        "before": "4149133617629129332420430513057259/5192296858534827628530496329220096",
+        "at": "66543626667894170230752154551511641/83076749736557242056487941267521536"
+      },
+      "9/10": {
+        "transitions": 89,
+        "readings": 90,
+        "before": "6661722557313862508528398874761346915787383084605856448028734593467411184912421/7410693711188236507108543040556026102609279018600996098525285376506440296955904",
+        "at": "1668117459968276823352842522850592220616647148397277620388332520952295852082765/1852673427797059126777135760139006525652319754650249024631321344126610074238976"
+      },
+      "19/20": {
+        "transitions": 147,
+        "readings": 148,
+        "before": "84258207596359728115853431968999241971903676866184000859217288039526336736426665823219435401988531278791455258494060170635351145657/88725430211866075506509253892578678509965986412026130405455346579667881849780019937279180995332466499116518750764914298527173050368",
+        "at": "337272970600166530546913833290208495597552108495101427101344395876866227936438274328823248226593113634354667618782282672507672421493/354901720847464302026037015570314714039863945648104521621821386318671527399120079749116723981329865996466075003059657194108692201472"
+      }
+    },
+    "memory_states_for_89_intervals": 57
+  },
+  "absolute": {
+    "task": "A",
+    "required_retained_states": 16,
+    "allocation": {
+      "reference_0_probes_0": {
+        "observations": 0,
+        "actuations": 0,
+        "stroke_segments": 0,
+        "ticks": 6,
+        "work": 14,
+        "stored_bits_before_lift": 0,
+        "scores": {
+          "D": "2",
+          "P": "2",
+          "U": "17/16"
+        }
+      },
+      "reference_1_probes_0": {
+        "observations": 1,
+        "actuations": 0,
+        "stroke_segments": 0,
+        "ticks": 7,
+        "work": 15,
+        "stored_bits_before_lift": 1,
+        "scores": {
+          "D": "5/2",
+          "P": "19/8",
+          "U": "3/2"
+        }
+      },
+      "reference_0_probes_1": {
+        "observations": 1,
+        "actuations": 1,
+        "stroke_segments": 2,
+        "ticks": 8,
+        "work": 16,
+        "stored_bits_before_lift": 1,
+        "scores": {
+          "D": "5/2",
+          "P": "19/8",
+          "U": "3/2"
+        }
+      },
+      "reference_1_probes_1": {
+        "observations": 2,
+        "actuations": 1,
+        "stroke_segments": 2,
+        "ticks": 9,
+        "work": 17,
+        "stored_bits_before_lift": 2,
+        "scores": {
+          "D": "3",
+          "P": "11/4",
+          "U": "2"
+        }
+      },
+      "reference_0_probes_2": {
+        "observations": 2,
+        "actuations": 2,
+        "stroke_segments": 4,
+        "ticks": 10,
+        "work": 18,
+        "stored_bits_before_lift": 2,
+        "scores": {
+          "D": "3",
+          "P": "11/4",
+          "U": "2"
+        }
+      },
+      "reference_1_probes_2": {
+        "observations": 3,
+        "actuations": 2,
+        "stroke_segments": 4,
+        "ticks": 11,
+        "work": 19,
+        "stored_bits_before_lift": 3,
+        "scores": {
+          "D": "7/2",
+          "P": "25/8",
+          "U": "5/2"
+        }
+      },
+      "reference_0_probes_3": {
+        "observations": 3,
+        "actuations": 3,
+        "stroke_segments": 6,
+        "ticks": 12,
+        "work": 20,
+        "stored_bits_before_lift": 3,
+        "scores": {
+          "D": "7/2",
+          "P": "25/8",
+          "U": "5/2"
+        }
+      },
+      "reference_1_probes_3": {
+        "observations": 4,
+        "actuations": 3,
+        "stroke_segments": 6,
+        "ticks": 13,
+        "work": 21,
+        "stored_bits_before_lift": 4,
+        "scores": {
+          "D": "4",
+          "P": "7/2",
+          "U": "3"
+        }
+      }
+    }
+  },
+  "relative": {
+    "task": "B",
+    "required_retained_states": 8,
+    "allocation": {
+      "reference_0_probes_0": {
+        "observations": 0,
+        "actuations": 0,
+        "stroke_segments": 0,
+        "ticks": 5,
+        "work": 11,
+        "stored_bits_before_lift": 0,
+        "scores": {
+          "D": "3/2",
+          "P": "3/2",
+          "U": "5/8"
+        }
+      },
+      "reference_1_probes_0": {
+        "observations": 1,
+        "actuations": 0,
+        "stroke_segments": 0,
+        "ticks": 6,
+        "work": 12,
+        "stored_bits_before_lift": 0,
+        "scores": {
+          "D": "3/2",
+          "P": "3/2",
+          "U": "5/8"
+        }
+      },
+      "reference_0_probes_1": {
+        "observations": 1,
+        "actuations": 1,
+        "stroke_segments": 2,
+        "ticks": 7,
+        "work": 13,
+        "stored_bits_before_lift": 1,
+        "scores": {
+          "D": "3/2",
+          "P": "3/2",
+          "U": "5/8"
+        }
+      },
+      "reference_1_probes_1": {
+        "observations": 2,
+        "actuations": 1,
+        "stroke_segments": 2,
+        "ticks": 8,
+        "work": 14,
+        "stored_bits_before_lift": 1,
+        "scores": {
+          "D": "2",
+          "P": "15/8",
+          "U": "1"
+        }
+      },
+      "reference_0_probes_2": {
+        "observations": 2,
+        "actuations": 2,
+        "stroke_segments": 4,
+        "ticks": 9,
+        "work": 15,
+        "stored_bits_before_lift": 2,
+        "scores": {
+          "D": "3/2",
+          "P": "3/2",
+          "U": "3/4"
+        }
+      },
+      "reference_1_probes_2": {
+        "observations": 3,
+        "actuations": 2,
+        "stroke_segments": 4,
+        "ticks": 10,
+        "work": 16,
+        "stored_bits_before_lift": 2,
+        "scores": {
+          "D": "5/2",
+          "P": "9/4",
+          "U": "3/2"
+        }
+      },
+      "reference_0_probes_3": {
+        "observations": 3,
+        "actuations": 3,
+        "stroke_segments": 6,
+        "ticks": 11,
+        "work": 17,
+        "stored_bits_before_lift": 3,
+        "scores": {
+          "D": "3/2",
+          "P": "3/2",
+          "U": "1"
+        }
+      },
+      "reference_1_probes_3": {
+        "observations": 4,
+        "actuations": 3,
+        "stroke_segments": 6,
+        "ticks": 12,
+        "work": 18,
+        "stored_bits_before_lift": 3,
+        "scores": {
+          "D": "3",
+          "P": "21/8",
+          "U": "2"
+        }
+      }
+    }
+  }
+}
