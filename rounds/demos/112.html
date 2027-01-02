@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>存算做一体 · 分拣拨片实验</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#162d37;background:#f1f4f5;font:16px/1.6 system-ui,"Microsoft YaHei",sans-serif}main{max-width:1160px;margin:auto;padding:32px 24px}h1,h2,p{margin:0}h1{font-size:clamp(24px,4vw,36px);letter-spacing:1px}h2{font-size:19px}small,.muted,footer{color:#536b77}.top{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.top small{font-size:13px;letter-spacing:1.5px;font-weight:650}.line{height:1px;background:#becfd4;flex:1}header{margin:14px 0 22px}.tools{background:#142f3a;color:#fff;padding:16px 20px;border-radius:13px;display:flex;gap:16px 22px;align-items:center;flex-wrap:wrap}fieldset{border:0;padding:0;margin:0;display:flex;gap:10px;align-items:center}legend{font-size:13px;color:#c2dce5;padding:0;margin-bottom:2px}label{cursor:pointer;font-size:15px;white-space:nowrap}input{accent-color:#f5bf6b;vertical-align:middle;margin:0 5px 2px 0}button{background:#fff;color:#132f39;border:0;padding:9px 14px;cursor:pointer;border-radius:7px;font:inherit;font-weight:650;font-size:15px}button:disabled{opacity:.45;cursor:default}button#next{background:#f3be6a}button:focus-visible{outline:3px solid #5396ff;outline-offset:3px}.buttons{display:flex;align-items:center;margin-left:auto;gap:7px;flex-wrap:wrap}.step{display:flex;align-items:center;gap:14px;margin:21px 0 15px}.step output{font-weight:bold;white-space:nowrap}#n{flex:1;min-width:40px;accent-color:#126861}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.card{background:white;border:1px solid #d6e1e4;border-radius:14px;padding:17px;min-width:0}.name{display:flex;gap:8px;align-items:center}.tag{display:inline-grid;place-items:center;font-family:monospace;font-weight:bold;font-size:16px;background:#e6eff2;color:#385564;width:28px;height:28px;border-radius:7px}.card:last-child .tag{color:#0b655e;background:#d6f2eb}.desc{font-size:14px;color:#546b76;min-height:48px;margin:6px 0}.card svg{display:block;width:100%;margin:0 auto;max-width:360px}.status{display:flex;align-items:center;justify-content:space-between;gap:6px;margin:12px 0}.ok,.fail,.none{font-size:14px;padding:3px 10px;border-radius:5px;background:#dff3ea;color:#126452;font-weight:600}.fail{color:#a13b23;background:#fbe8df}.none{color:#536b77;background:#eef2f3}.strip{display:flex;gap:4px;margin-top:10px}.strip i{font:600 14px/27px system-ui;text-align:center;border-radius:4px;flex:1;font-style:normal;background:#f1f4f5;color:#667a82}.strip .pass{background:#0a766c;color:white}.strip .miss{background:#b6472d;color:white}.footer{border-top:1px solid #cddce0;padding-top:14px;margin-top:17px;font-size:14px;line-height:1.8}.notice{display:flex;align-items:baseline;gap:10px;background:#dfecef;border-radius:9px;padding:12px 16px;margin-top:16px}.notice b{white-space:nowrap}.card .after{line-height:1.65;font-size:15px;min-height:50px}#inputName{font-size:14px;white-space:nowrap}svg text{font-family:inherit;fill:#183641}svg text.label{font-size:14px}svg text.small{font-size:12px;fill:#526d7b}
+@media(max-width:900px){.buttons{margin-left:0}.grid{grid-template-columns:1fr}.desc,.card .after{min-height:0}.card{padding:16px}.tools{padding:13px}.notice{display:block}.notice b{display:block;margin-bottom:3px}main{padding:16px 12px}.step{gap:6px}.step output{font-size:14px}.buttons button{padding:8px 12px}}
+</style>
+<main>
+<div class="top"><small>理想物理学习机　/　第 112 轮</small><span class="line"></span><small>离线交互实验</small></div>
+<header><h1>一次读写，推动一件工件</h1>
+<p class="muted">三台分拣机使用相同的来料和选向规则。改变夹具，观察受力之后哪一边换了挡。</p></header>
+<section class="tools">
+<fieldset><legend>夹具</legend><label><input type="radio" name="jig" value="1" checked>可动</label><label><input type="radio" name="jig" value="0">固定</label></fieldset>
+<fieldset><legend>初始位置</legend><label><input type="radio" name="start" value="1" checked>错开</label><label><input type="radio" name="start" value="0">对齐</label></fieldset>
+<fieldset><legend>来料方向</legend><label><input type="radio" name="flow" value="1" checked>交替</label><label><input type="radio" name="flow" value="0">正放</label></fieldset>
+<div class="buttons"><button id="zero">复位</button><button id="prev">上件</button><button id="next">推下一件</button><button id="last">看完 8 件</button></div>
+</section>
+<div class="step"><output id="counter"></output><input id="n" type="range" min="0" max="8" step="1" value="2" aria-label="已推工件数"><span id="inputName"></span></div>
+<div class="grid" id="cards" aria-live="polite"></div>
+<div class="notice"><b>观察结果</b><span id="note"></span></div>
+<footer class="footer">图中两条横轨显示本次推料前的状态。正放时按拨片方向推，反放时左右互换。先判定这一件是否合格，纠偏从下一件生效。换挡不会追回已经推错的工件。<br>本页展示状态转移，未按真实尺寸绘制。每组试验固定推 8 件，不施加报告中另设的时间与供能上限。✓ 表示合格，× 表示错件。</footer>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const modes=[['R','只读','锁住记忆，夹具仍可能被工件推动。'],['W','失败就写','失败时翻转记忆，夹具独立响应。'],['A','共用纠偏行程','失败时只有一格行程，先让位的一端用掉它。']];
+function run(mode,mobile,start,flip,n){
+ let s=0,t=start,g=0,h=[],r={s,t,ss:s,tt:t,db:0,dj:0};
+ for(let j=0;j<n;j++){
+  const x=(j%2)*flip, y=s^x, goal=t^x, bad=goal^y;
+  const dj=bad*mobile,db=bad*(mode==='W'?1:mode==='A'?1-mobile:0);
+  r={s,t,x,y,goal,bad,ss:s^db,tt:t^dj,db,dj};
+  s=r.ss;t=r.tt;g+=1-bad;h.push(bad);
+ }
+ return {r,g,h};
+}
+function rail(top,num,title,fill,shape){
+ const x=num?238:108;
+ return '<text x="10" y="'+(top+5)+'" class="label">'+title+'</text><path d="M108 '+top+'h130" stroke="#cbd8dc" stroke-width="6" stroke-linecap="round"/><g fill="white" stroke="#9fbac1"><circle cx="108" cy="'+top+'" r="6"/><circle cx="238" cy="'+top+'" r="6"/></g>'+
+ (shape?'<rect x="'+(x-10)+'" y="'+(top-10)+'" width="20" height="20" rx="4" fill="'+fill+'"/>':'<circle cx="'+x+'" cy="'+top+'" r="11" fill="'+fill+'"/>')+'<text x="279" y="'+(top+5)+'" class="label">'+num+'</text>';
+}
+function draw(r,n){
+ const pos=r.y?238:108,goal=r.goal?238:108;
+ let layer=rail(42,r.s,'拨片 s','#126865',0)+rail(80,r.t,'夹具 θ','#cc7b17',1);
+ layer+='<text class="small" x="104" y="17">0</text><text class="small" x="234" y="17">1</text><text x="10" y="141" class="label">落点</text>';
+ for(const x of [108,238]){
+  const ok=n&&x===goal;
+  layer+='<rect x="'+(x-30)+'" y="118" width="60" height="38" rx="7" fill="'+(ok?'#d9f3ed':'#ecf0f2')+'" stroke="'+(ok?'#14877c':'#cbd8dd')+'"/><text x="'+x+'" y="175" class="small" text-anchor="middle">'+(x===108?'左':'右')+(ok?' · 目标':'')+'</text>';
+ }
+ if(n)layer+='<path d="M173 103 L'+pos+' 134" stroke="#69818b" fill="none" stroke-width="2"/><rect x="'+(pos-11)+'" y="126" width="22" height="22" rx="4" fill="'+(r.bad?'#b6472d':'#0a766c')+'"/>';
+ return '<svg viewBox="0 0 306 185" role="img" aria-label="记忆为'+r.s+'，夹具为'+r.t+(n?'，推向'+(r.y?'右':'左'):'')+'"><rect width="306" height="185" rx="10" fill="#f6f9fa"/>'+layer+'</svg>';
+}
+function render(){
+ const radio=key=>Number(document.querySelector('input[name="'+key+'"]:checked').value);
+ const n=+$('n').value, m=radio('jig'), start=radio('start'), flip=radio('flow');
+ $('counter').textContent='已推 '+n+' / 8 件';
+ $('inputName').textContent=n?'本件'+(flip&&n%2===0?'反放':'正放'):'开始前';
+ $('prev').disabled=$('zero').disabled=!n;
+ $('next').disabled=$('last').disabled=n===8;
+ $('cards').innerHTML=modes.map(([mode,title,desc])=>{
+  const {r,g,h}=run(mode,m,start,flip,n);
+  let msg=r.db&&r.dj?'双方都换挡，仍然错开':r.db?'记忆翻转，夹具保持':r.dj?'夹具换挡，记忆保持':r.bad?'双方都保持，仍然错开':'双方保持对齐';
+  return '<section class="card"><div class="name"><span class="tag">'+mode+'</span><h2>'+title+'</h2></div><p class="desc">'+desc+'</p>'+draw(r,n)+'<div class="status"><span class="'+(!n?'none':r.bad?'fail':'ok')+'">'+(!n?'待机':r.bad?'本件推错':'本件合格')+'</span><strong>合格 '+g+' / '+n+'</strong></div><div class="after">'+(n?msg+'<br>下次起点　s = '+r.ss+'，θ = '+r.tt:'拨片与夹具'+(start?'错开':'已对齐'))+'</div><div class="strip">'+Array.from({length:8},(_,i)=>i<n?'<i class="'+(h[i]?'miss':'pass')+'">'+(h[i]?'×':'✓')+'</i>':'<i>'+(i+1)+'</i>').join('')+'</div></section>';
+ }).join('');
+ $('note').textContent= !start?'起步就对齐，三台机器都能持续交付。切换到“错开”才能看出纠偏差异。':!n?'三台机器最初都错开，第一件都要为取得接触反馈付出代价。':m?'可动夹具会自己换挡。W 又翻了一次记忆，结果双方每次都错开。R 和 A 把变化留在了工作台上。':'固定夹具无法换挡。R 一直推错。W 和 A 用第一次失败改写内部记忆，以后都能推对。';
+}
+for(const name of ['jig','start','flow'])document.querySelectorAll('input[name="'+name+'"]').forEach(i=>i.onchange=render);
+$('n').oninput=render;
+function move(n){$('n').value=Math.max(0,Math.min(8,n));render()}
+$('zero').onclick=()=>move(0);$('prev').onclick=()=>move(+$('n').value-1);$('next').onclick=()=>move(+$('n').value+1);$('last').onclick=()=>move(8);render();
+</script></html>

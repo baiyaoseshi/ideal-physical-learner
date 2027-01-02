@@ -1,10 +1,10 @@
 # What can an ideal physical learner achieve with finite resources?
 
-**Research synthesis, rounds 1–96** · From identifying black-box rules to learning from the outcomes of actions · 31 December 2026
+**Research through round 115** · [Paper covering rounds 1–96](paper/有限资源下理想物理学习机的可复现能力.pdf) · [Studies, code and demos for rounds 97–115](rounds/README.en.md)
 
 Research lead **[baiyaoseshi](https://github.com/baiyaoseshi)** · **Open to work** · [937692907@qq.com](mailto:937692907@qq.com)
 
-[中文](README.md) · [Paper (PDF)](paper/有限资源下理想物理学习机的可复现能力.pdf) · [Full text](paper/有限资源下理想物理学习机的可复现能力.md) · [Overview of all 96 rounds](docs/notes/理想物理学习机_第01至96轮研究总览.md) · [Reproduction guide](docs/REPRODUCING.md) · [Contributions and AI use](#research-contributions-and-ai-disclosure) · [MITNC-1.0](LICENSE)
+[中文](README.md) · [Paper text](paper/有限资源下理想物理学习机的可复现能力.md) · [Overview of rounds 1–96](docs/notes/理想物理学习机_第01至96轮研究总览.md) · [Reproduction guide](docs/REPRODUCING.md) · [Contributions and AI use](#research-contributions-and-ai-disclosure) · [MITNC-1.0](LICENSE)
 
 **A machine can learn a rule more accurately and still produce fewer good parts.**
 
@@ -14,9 +14,13 @@ A machine can also [act optimally without identifying the rule](paper/有限资�
 
 We count the time and energy spent observing, remembering, acting and resetting to measure how much a machine can repeatedly accomplish on new tasks using past experience.
 
+**A rule can stay fixed forever and still give the learner no shortcut.** In [round 115](rounds/notes/115.md), experience with one device helps predict another when their wiring differs in a systematic way. Under a uniformly sampled fixed one-to-one mapping, every unused answer remains equally likely. [Explore the follow-up studies](rounds/README.en.md).
+
 ## Research contributions and AI disclosure
 
-**Research lead · [baiyaoseshi](https://github.com/baiyaoseshi)** initiated the project, proposed its Five Rings framework for analyzing resources and information, and formulated the central question about ideal physical learners. Across the 96 rounds, baiyaoseshi defined distinct roles for prediction, physical execution and learning, set the assumptions about local observations and limited resources, chose the direction of each stage and revised assumptions in light of the results.
+**Research lead · [baiyaoseshi](https://github.com/baiyaoseshi)** initiated the project, proposed its Five Rings framework for analyzing resources and information, and formulated the central question about ideal physical learners. Throughout the project, baiyaoseshi defined distinct roles for prediction, physical execution and learning, set the assumptions about local observations and limited resources, chose the direction of each stage and revised assumptions in light of the results.
+
+In the follow-up studies, baiyaoseshi proposed the bit model, alternative carry rules and the idea of combining storage, computation and physical action in a single stroke.
 
 **AI assistance · OpenAI ChatGPT and Codex** helped formulate models, derive results, explore proof strategies, look for counterexamples, design numerical experiments, implement and check calculations, organize the research notes, draft the paper and build the reproduction workflow. Both are disclosed as research tools and receive no authorship credit.
 
@@ -33,6 +37,10 @@ We count the time and energy spent observing, remembering, acting and resetting 
 | 90–91 | When does a change of mathematical representation repay its cost? | With a [fixed set of operations](docs/notes/理想学习机91_从物理后果到数学表达的改变.md), choosing an existing representation first beats the best fixed one on iteration **2**. Building one from parts first does so on iteration **3**, including verification, rollback and reset costs. |
 | 92–94 | Does observation order matter when [the same components](docs/notes/理想学习机93_共用物理元件的整机极限.md) must also reset? | A reversible device with seven bits must clear its scratch space without exporting extra records. At the best mean output, [adaptive observation](docs/notes/第94轮_十二次接触的下界和可逆装置.md) lowers the minimum worst-case number of contacts from **13 to 12**. |
 | 95–96 | Can a machine learn both a static response and its dynamics while acting? | Starting with [what a sampling interval hides](docs/notes/第95轮_采样间隔与动力生成元的辨识.md), we derive optimal output under three kinds of dynamics for [a rotor](docs/notes/第96轮_转台生产中的试验反馈与复位.md) that can use calibration, production feedback or both. |
+| 97–101 | Can a machine change its own operators? | [Rewiring a fixed stock of components](rounds/notes/100.md) pays off when reuse covers exploration and reconfiguration. |
+| 102–107 | How much information must flow back? | [One-bit tests](rounds/notes/105.md) can find a good edit without describing the effect of every possible change. |
+| 108–111 | When is a rule worth compiling? | [Reordering the same updates](rounds/notes/111.md) can turn a time saving into a loss. |
+| 112–115 | How can physical contact and experience shape the next action? | [Movable contacts](rounds/notes/114.md) allow experience to travel between partners. [Program search](rounds/notes/115.md) shows when past successes narrow the next search. |
 
 The paper and supporting notes are in Chinese. The [review of rounds 1–89](docs/notes/理想物理学习机_第01至89轮阶段总结.md) collects earlier devices and counterexamples. The [reference index](docs/REFERENCES.md) connects the paper to derivations and computational evidence. This repository includes selected records and programs. For some earlier experiments only the notes are included.
 
@@ -77,7 +85,7 @@ D has fixed directions and P allows independent random reversals. Both report ex
 
 ## Related work and sources
 
-The six references below were added in this revision to compare methods and assumptions. The proofs, constructions and numerical results in the paper are documented in [25 project records](docs/REFERENCES.md). These comparisons do not establish priority or independently validate the results.
+The paper covering rounds 1–96 uses the six references below to compare methods and assumptions. The proofs, constructions and numerical results in the paper are documented in [25 project records](docs/REFERENCES.md). These comparisons do not establish priority or independently validate the results.
 
 | Topic | External work | Question in this paper |
 | --- | --- | --- |
@@ -88,6 +96,10 @@ The six references below were added in this revision to compare methods and assu
 | Costly feedback | [E6 · Tucker et al. (2023)](https://proceedings.mlr.press/v216/tucker23a.html) study regret when reward observations carry a cost. | What output is attainable when feedback consumes production time and energy? (§§7–11) |
 
 ## Reproduce the calculations
+
+For the [19 follow-up studies](rounds/README.en.md), run `python rounds/verify.py` from the repository root with Python 3.12 and Node.js 18+. To check only round 115, run `python rounds/verify.py 115` with Python alone.
+
+### Paper covering rounds 1–96
 
 Use Python 3.12 from the repository root with assertions enabled. The first command uses only the standard library to replay 58 policies and check the main rotor table.
 
@@ -105,6 +117,8 @@ python reproduce.py
 The last line of a successful full run starts with `PASS: 14 regenerated reports checked.` New outputs go to `generated/`, leaving the [reference results](results/) unchanged. Use `python reproduce.py --core` for the six Appendix A reports. After installation, no network connection, external data or GPU is needed. See the [reproduction guide](docs/REPRODUCING.md) and [source code](src/).
 
 ## Citation
+
+For rounds 97–115, cite the [individual report](rounds/README.en.md) by round, title and commit. The original paper is cited below.
 
 baiyaoseshi (research lead), 理想物理学习机研究项目 (2026). *有限资源下理想物理学习机的可复现能力——从黑盒规律的辨识到行动反馈的净收益*. Research manuscript covering rounds 1–96, 31 December. In Chinese.
 

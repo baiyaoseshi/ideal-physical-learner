@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>八枚拨片怎样找到搭档 · 模拟比特 114</title>
+<style>
+:root{--ink:#152c3d;--dim:#536777;--blue:#245abe;--paper:#f5f4ef;--rule:#d8dfe0;--hot:#ad4918;--ok:#087665}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1080px;margin:auto;padding:32px 25px 58px}
+small,.eyebrow{color:var(--dim);font-size:13px;letter-spacing:.08em}h1,h2,p{margin:0}h1{font-size:clamp(28px,4vw,44px);line-height:1.25;margin:8px 0 14px;letter-spacing:-.04em}h2{font-size:22px;margin:0 0 8px}p{max-width:800px}section{background:white;border:1px solid var(--rule);border-radius:17px;margin-top:24px;padding:22px 26px}
+header .eyebrow{font-weight:bold;color:var(--ok)}.sub{font-size:14px;color:var(--dim)}
+form,.buttons,.legend{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:12px 0}
+button,select,input{font:inherit;color:inherit}button,select{font-size:14px;border:1px solid #bdc9ce;padding:7px 12px;border-radius:8px;background:white;cursor:pointer}
+button:hover,select:hover{background:#f2f6fc}button.primary{color:white;background:var(--blue);border-color:var(--blue)}button.primary:hover{background:#174390}button:disabled{cursor:default;opacity:.5}input{accent-color:var(--blue)}
+form label{font-size:14px}form label:last-child{margin-left:auto}.stage{display:grid;grid-template-columns:1fr 1.12fr;gap:26px;border-top:1px solid var(--rule);padding-top:18px;margin-top:14px}
+.board{background:#f6f9fa;border-radius:12px;padding:10px 15px 14px;align-self:start}#diagram{display:block;width:100%;max-width:424px;margin:auto}
+.legend{justify-content:center;font-size:13px;margin:4px 0;gap:15px}.legend span:before{content:"";display:inline-block;width:19px;margin:0 5px 4px 0;border-top:3px dashed var(--blue)}.legend span:nth-child(2):before{border-top:5px solid var(--ok)}.legend span:nth-child(3):before{border-top:5px solid var(--hot)}
+.titlebar,.split{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}#stage{font-size:19px}#phase{font-size:14px;color:var(--dim)}progress{width:100%;height:9px;accent-color:var(--blue)}
+#rows{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0 18px}#rows div{border:1px solid var(--rule);border-radius:9px;padding:8px 12px;font-size:14px}#rows b{font-size:17px;margin-right:10px;white-space:nowrap}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:10px 0} .metric{font-size:13px;color:var(--dim)}.metric strong{display:block;font-size:24px;color:var(--ink);line-height:1.3}.metric.green strong{color:var(--ok)}
+#desc{background:#eff6f4;color:#174b47;font-size:14px;padding:10px 14px;border-radius:8px;margin-top:12px}
+.graph{position:relative;margin-top:25px;display:flex;align-items:stretch;height:202px;gap:4px;border-bottom:1px solid var(--rule);margin-bottom:38px}
+.graph button{position:relative;background:#f4f6f7;padding:0;flex:1 1 0;border-radius:4px 4px 0 0;border:none;min-width:0}
+.graph button span{position:absolute;top:calc(100% + 4px);left:50%;transform:translateX(-50%);font-size:13px}.graph button i{position:absolute;bottom:0;left:0;right:0;background:#9fbfb9;border-radius:4px 4px 0 0}.graph button:hover i{background:#548d83}
+.graph button[aria-pressed=true] i{background:var(--ok)}.graph button[aria-pressed=true] span{font-weight:bold;color:var(--ok)}
+#fixed{position:absolute;left:0;right:0;top:50%;border-top:2px dashed var(--hot);pointer-events:none}#fixed span{position:absolute;top:-25px;left:0;padding:1px 6px;color:#81330d;font-size:13px;background:#fff6ed;border-radius:4px}
+#detail{font-size:15px;border-left:3px solid var(--ok);padding-left:12px;margin:18px 0}footer{margin-top:22px;color:var(--dim);font-size:14px}
+@media(max-width:740px){main{padding:22px 12px 40px}section{padding:15px}.stage{grid-template-columns:1fr;gap:15px}form label:last-child{margin-left:0}.board{padding:5px 6px 9px}.graph button span{font-size:10px;writing-mode:vertical-rl;transform:translateX(-50%) rotate(180deg)}.graph{margin-bottom:45px;gap:3px;height:156px}#rows div{padding:7px}#rows b{font-size:15px;margin-right:5px}.metric strong{font-size:20px}.metric{font-size:12px}button,select{padding:7px 9px}.buttons{gap:6px}.legend{gap:9px}}
+</style>
+<main>
+<header><div class="eyebrow">理想物理学习机　/　第 114 轮　·　离线实验</div>
+<h1>八枚拨片怎样找到搭档</h1>
+<p>每枚拨片有三个邻居，却只有一个能传力的触头。接不上，两头各自随机转向。接上了就留下来。再看推料方向是否需要改变。</p></header>
+<section>
+<h2>哪两枚能传上力？</h2>
+<p class="sub">立方体展开成内外两个方框。圆里的 0 和 1 是拨片挡位，橙色短线是触头朝向。每拍有四件同时到达。</p>
+<form onsubmit="return false"><label>每组连续 <select id="batch"></select> 拍</label>
+<label><input id="freeze" type="checkbox"> 冻结方向学习</label><label>来料种子 <select id="seed"><option>114</option><option>115</option><option>116</option><option>117</option></select></label></form>
+<div class="stage">
+<div class="board">
+<svg id="diagram" viewBox="0 0 420 420" role="img" aria-label="本拍结束后的触头位置与当前工件要求"></svg>
+<div class="legend"><span>本组需要</span><span>已对准</span><span>触头</span></div></div>
+<div>
+<div class="titlebar"><b id="stage"></b><span id="phase"></span></div>
+<progress id="progress" max="1" value="0"></progress>
+<div class="buttons"><button class="primary" id="play">连续运行</button><button id="step">走一拍</button><button id="skip">走到组末</button><button id="finish">走完全批</button><button id="reset">重来</button></div>
+<div id="rows"></div>
+<div class="metrics" id="metrics"></div>
+<div id="desc"></div>
+</div></div>
+<p class="sub" style="margin-top:15px">这是单次轨迹。图中显示动作后的挡位和朝向，四格记录刚才那一拍的结果。重新落位期间不能接件。工作能耗按已触发的动作计费，整批结束会另加 80 mJ 复位。外部统计不会传给拨片。</p>
+</section>
+<section>
+<h2>同样的 49,152 件，换搭档的频率有多重要？</h2>
+<p class="sub">点击柱子查看对应批长。以下是允许方向学习时的分布均值，独立于上面的单次轨迹。横轴为每组连续拍数，纵轴为交付率。</p>
+<div class="graph" id="chart"><div id="fixed" style="z-index:1"><span>六条固定边最多 50%</span></div></div>
+<div class="metrics" id="values"></div>
+<div id="detail"></div>
+<p class="sub">每种批长下，每条边的来料总数都是 4,096 件，供能上限 393,296 mJ，全程 24,582 ms。方向正确率指最后一次复位前，随机选取一组无反馈搭档，假定已接通时应往哪边推。它不包含接触失败。</p>
+</section>
+<footer>模型内的机械动作与价格。没有实物测量。完整假设、固定结构的优化范围和概率推导见第 114 轮报告。</footer>
+</main>
+<script>
+"use strict";
+const data=[[2,4463.3249831294,44645.2942343944,43.3807824761,1],[4,6163.8437741822,42934.5404053648,53.6158204531,1],[8,9585.2288403743,39492.979467788,73.7916918377,1],[16,15985.3194035452,33053.8532511936,112.8273452613,1],[32,25587.2852791352,23372.8510366336,191.8636842312,1],[64,35266.0574732771,13504.0219830838,381.9205436392,0.9999999967],[128,41400.4250635125,6908.3197743242,843.2551621633,0.9999715669],[256,43901.4695423966,3455.9990203952,1794.5314372082,0.9955447858],[512,43989.2279825207,1727.9999999998,3434.7720174794,0.9438724518],[1024,42854.87890625,864,5433.12109375,0.80078125],[2048,41608.25,432,7111.75,0.625],[4096,40776,216,8160,0.5]];
+const $=id=>document.getElementById(id), names="ABCDEFGH";
+const match=[[[0,1],[2,3],[4,5],[6,7]],[[1,2],[3,4],[5,6],[7,0]],[[0,3],[2,5],[4,7],[6,1]]];
+const xy=[[42,42],[378,42],[378,378],[42,378],[136,284],[284,284],[284,136],[136,136]];
+const fmt=x=>x.toLocaleString('zh-CN',{maximumFractionDigits:0});
+const metric=(label,value,green=false)=>'<div class="metric '+(green?'green':'')+'">'+label+'<strong>'+value+'</strong></div>';
+let seed,th,s,jaw,wait,h,slot,p,events,ok,miss,busy,writes,wrong,mj,timer;
+function draw(n){
+ let v; do {seed=(Math.imul(1664525,seed)+1013904223)>>>0;v=seed}while(v>=Math.floor(4294967296/n)*n);
+ return n===2?v>>>31:v%n;
+}
+function stop(){clearInterval(timer);timer=null;$('play').textContent='连续运行'}
+function reset(){
+ stop();h=+$('batch').value;seed=+$('seed').value;th=Array.from({length:8},()=>draw(2));s=Array(8).fill(0);
+ jaw=[0,1,0,1,0,1,0,1];wait=Array(8).fill(0);slot=p=ok=miss=busy=writes=wrong=mj=0;events='....';render()
+}
+function tick(){
+ if(slot>=12288)return;
+ p=Math.floor(slot/h)%3;events='';
+ for(const [a,b] of match[p]){
+   let [i,j]=draw(2)===0?[a,b]:[b,a],x=draw(2);
+   if(wait[i]||wait[j]){wait[i]--;wait[j]--;busy++;events+='-'}
+   else if(jaw[i]!==p||jaw[j]!==p){
+     const u=x^s[i], v=0^s[j];
+     jaw[i]=draw(3);jaw[j]=draw(3);wait[i]=wait[j]=1;miss++;mj+=16;events+='s';
+   }else{
+     const y=(x^s[i])^s[j];mj+=6;
+     if(y===(x^th[i]^th[j])){ok++;events+='+'}
+     else if(p===2||$('freeze').checked){wrong++;events+='x'}
+     else{s[j]^=1;writes++;mj+=2;events+='w'}
+   }
+ }
+ slot++;
+}
+
+function line(i,j,color,width,dash='',offset=0,length=0){
+ const [a,b]=xy[i],[c,d]=xy[j],r=Math.hypot(c-a,d-b),u=(c-a)/r,v=(d-b)/r;
+ return '<line x1="'+(a+u*offset)+'" y1="'+(b+v*offset)+'" x2="'+(a+u*(length||r))+'" y2="'+(b+v*(length||r))+'" stroke="'+color+'" stroke-width="'+width+'" stroke-linecap="round" stroke-dasharray="'+dash+'"/>'
+}
+function render(){
+ let svg='',count=0;
+ for(const edges of match)for(const [i,j] of edges)svg+=line(i,j,'#d7dfe3',2);
+ for(const [i,j] of match[p]){
+   const yes=jaw[i]===p&&jaw[j]===p&&!wait[i];
+   if(yes)count++;
+   svg+=yes?line(i,j,'#087665',7):line(i,j,'#3764bf',3,'5 7')
+ }
+ for(let i=0;i<8;i++){
+   const [x,y]=xy[i],e=match[jaw[i]].find(e=>e.includes(i)),j=e[0]===i?e[1]:e[0];
+   svg+=line(i,j,wait[i]?'#cca88b':'#c35e2e',9,'',23,42);
+   svg+='<circle cx="'+x+'" cy="'+y+'" r="25" fill="'+(s[i]?'#17394b':'#fff')+'" stroke="#17394b" stroke-width="2"/><text x="'+x+'" y="'+(y+6)+'" font-size="18" font-weight="bold" text-anchor="middle" fill="'+(s[i]?'white':'#17394b')+'">'+names[i]+' '+s[i]+'</text>';
+ }
+ $('diagram').innerHTML=svg;
+ $('stage').textContent=['甲组 · 有反馈','乙组 · 有反馈','丙组 · 无反馈'][p];
+ $('phase').textContent='组内 '+(slot?(slot-1)%h+1:0)+' / '+h+' 拍';
+ $('progress').value=(slot?(slot-1)%h+1:0)/h;
+ const words={'.':'等待','s':'空推转向','-':'落位中','w':'推错换挡','x':'推错保持','+':'合格'};
+ $('rows').innerHTML=match[p].map(([a,b],t)=>'<div><b>'+names[a]+'–'+names[b]+'</b><span style="color:'+({'s':'#ad4918','w':'#ad4918','+':'#087665'}[events[t]]||'#536777')+'">'+words[events[t]]+'</span></div>').join('');
+ const finished=slot===12288;
+ $('metrics').innerHTML=metric('合格 / 来料',fmt(ok)+' / '+fmt(4*slot),true)+metric('空推与落位',fmt(miss+busy))+metric('推错',fmt(writes+wrong))+metric('方向换挡',fmt(writes))+metric('当前对准',count+' / 4')+metric('能耗 · mJ',fmt(mj+(finished?80:0)));
+ $('desc').textContent=finished?'全部工件已处理。图示复位前最后一拍，合计已计入复位。':slot&&slot%h===0?'本组结束。再走一拍，看原来的搭档能否满足新来料。':!slot?'先走一拍。八枚拨片起初沿环向前，没有一对相向。':p===2?'丙组即使推错也没有方向反馈。能否推对，取决于甲、乙组留下的经验。':count===4?'四对触头已对准。接下来能继续复用。若方向推错，末端换挡。':'没传上力的两头各选一个新方向，下一拍专门用来落位。';
+ if(finished)stop();
+ for(const id of ['step','play','skip','finish'])$(id).disabled=finished;
+}
+function show(t){
+ const [n,ok,lost,err,acc]=data[t];
+ document.querySelectorAll('#chart button').forEach((b,i)=>b.setAttribute('aria-pressed',i===t?'true':'false'));
+ $('values').innerHTML=metric('平均合格',fmt(ok),true)+metric('空推与落位',fmt(lost))+metric('接上却推错',fmt(err));
+ $('detail').textContent='连续 '+fmt(n)+' 拍，平均交付率 '+(100*ok/49152).toFixed(2)+'%，最终方向正确率'+(acc>.99995?'接近 100%':'为 '+(100*acc).toFixed(2)+'%')+'。'+(n<=16?'频繁换搭档，方向即使学会了，也很少有机会推料。':n>=1024?'同一对搭档重复很久，新经验很少有机会传给其他搭档。':'这组批长下，扣除改接和试错损耗，仍超过六条直接固定边的上限。');
+}
+data.forEach(([n,ok],i)=>{
+ $('batch').add(new Option(n,n));
+ const b=document.createElement('button');b.innerHTML='<i style="height:'+ok/49152*100+'%"></i><span>'+n+'</span>';b.title=n+' 拍合格 '+fmt(ok)+' 件';b.setAttribute('aria-label',b.title);b.onclick=()=>show(i);$('chart').append(b);
+});
+$('batch').value=256;
+for(const id of ['batch','freeze','seed'])$(id).onchange=reset;
+$('step').onclick=()=>{stop();tick();render()};
+$('skip').onclick=()=>{stop();let n=h-slot%h;while(n-->0)tick();render()};
+$('play').onclick=()=>{if(timer){stop();return} $('play').textContent='暂停';timer=setInterval(()=>{tick();render()},240)};
+$('finish').onclick=()=>{stop();while(slot<12288)tick();render()};
+$('reset').onclick=reset;
+reset();show(7);
+</script></html>

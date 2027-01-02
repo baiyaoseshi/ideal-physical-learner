@@ -1,0 +1,99 @@
+{
+  "model": "114",
+  "primary": {
+    "H": 256,
+    "k": 2,
+    "cycles": 16,
+    "N": 49152,
+    "search_fail": 1727.9995101976,
+    "busy_lost": 1727.9995101976,
+    "connected": 45696.0009796047,
+    "flips": 13.9139532867,
+    "blind_errors": 1780.6174839215,
+    "wrong_connected": 1794.5314372082,
+    "ok": 43901.4695423966,
+    "yield_fraction": 0.8931776844,
+    "blind_delivered": 13451.3828426134,
+    "final_direction": 0.9955447858,
+    "pushes": 94856.0009796047,
+    "mj": 301931.8259473638,
+    "max_mj": 393296,
+    "ms": 24582
+  },
+  "static": {
+    "subsets": 4096,
+    "at_most_six": 2510,
+    "known_blind_relations": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      2,
+      3,
+      4,
+      4
+    ],
+    "four_jaw_optimum": 16382.0,
+    "max_six": 24576,
+    "max_eight": 32768,
+    "same_rule_six": 24570.0000915527,
+    "exact_score": "3893271920458059384722299815985152/158456325028528675187087900672",
+    "best_masks": [
+      95,
+      175,
+      245,
+      250
+    ],
+    "with_relays": {
+      "6": 40968,
+      "8": 43698
+    },
+    "fixed_floor_any_H": 24570
+  },
+  "all_12_fixed": {
+    "ok": 47222.8012193673,
+    "flips": 13.9139535785,
+    "blind_errors": 1915.2848270541,
+    "final_direction": 0.9955448007
+  },
+  "frozen_signs": {
+    "H": 256,
+    "k": 2,
+    "cycles": 16,
+    "N": 49152,
+    "search_fail": 1727.9995101976,
+    "busy_lost": 1727.9995101976,
+    "connected": 45696.0009796047,
+    "flips": 0.0,
+    "blind_errors": null,
+    "wrong_connected": 22848.0004898024,
+    "ok": 22848.0004898024,
+    "yield_fraction": 0.46484376,
+    "blind_delivered": 7616.0001632675,
+    "final_direction": 0.5,
+    "pushes": 94856.0009796047,
+    "mj": 301903.9980407905,
+    "max_mj": 393296,
+    "ms": 24582
+  },
+  "certificate": {
+    "expectation_floor": 30336,
+    "geometric_counts": 128,
+    "fail_from": 4032,
+    "loss_probability_bound": 6.018539597918254e-78
+  },
+  "checks": {
+    "copy_trajectories": 45568,
+    "geometry": 30000,
+    "local_truth_table": 32
+  },
+  "scale": 10000000000000000000000,
+  "replay": {
+    "seed": 114,
+    "h": 256,
+    "k": 2,
+    "cycles": 2,
+    "reset_mj": 80
+  }
+}

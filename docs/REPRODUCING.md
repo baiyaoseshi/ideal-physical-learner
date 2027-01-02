@@ -1,5 +1,7 @@
 # 复算指南
 
+[第 97 至 115 轮复算与演示](../rounds/README.md)使用独立命令。运行 `python rounds/verify.py` 可检查全部 19 轮，`python rounds/verify.py 115` 只检查第 115 轮。下文说明第 1 至 96 轮综合论文的复算。
+
 [返回首页](../README.md) · [论文 PDF](../paper/有限资源下理想物理学习机的可复现能力.pdf) · [资料索引](REFERENCES.md)
 
 ## 选择复核范围

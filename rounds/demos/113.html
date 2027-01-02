@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>八枚拨片的局部学习 · 第113轮</title>
+<style>
+:root{--ink:#153748;--muted:#516a78;--teal:#076d67;--gold:#af5518;--bd:#ccdce1;--blue:#3156a4}
+*{box-sizing:border-box}body{margin:0;background:#f1f5f6;color:var(--ink);font:16px/1.6 system-ui,"Microsoft YaHei",sans-serif}main{max-width:1140px;margin:0 auto;padding:26px 24px 36px}header{margin-bottom:19px}.pre{font-size:13px;font-weight:700;letter-spacing:1.8px;color:var(--teal)}
+h1,h2,p{margin:0}h1{font-size:clamp(23px,3.2vw,35px);line-height:1.4;margin:3px 0 4px}h2{font-size:18px}
+p,small{color:var(--muted)}.menu{background:#143747;padding:15px 17px;border-radius:14px 14px 0 0;color:#fff;display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px}
+button,select{font:inherit;font-size:15px;border:1px solid transparent;background:white;color:var(--ink);border-radius:8px;padding:7px 12px;cursor:pointer;font-weight:600}button:disabled{opacity:.5;cursor:default}button:hover:not(:disabled){box-shadow:inset 0 0 0 2px #4b9e9d}button:focus-visible,select:focus-visible{outline:3px solid #d57928}select{max-width:100%}#plus{background:#ffcc8c}#seed{font-variant-numeric:tabular-nums}.spacer{flex:1}
+.btns,.flex{display:flex;flex-wrap:wrap;align-items:center;gap:8px}.timeline{display:flex;align-items:center;gap:15px;padding:13px 19px;background:#e0eaec;border-radius:0 0 12px 12px}.timeline output{white-space:nowrap;font-weight:700}.timeline input{width:100%;min-width:30px;accent-color:var(--teal)}.grid{display:grid;grid-template-columns:1.1fr 1fr;gap:16px;margin-top:16px}.box{border:1px solid var(--bd);background:white;border-radius:14px;padding:18px 20px;min-width:0}.right{display:flex;flex-direction:column;gap:13px;min-width:0}
+.head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px}.diagram{display:block;width:100%;max-width:515px;margin:5px auto 0}svg text{font-family:inherit;font-size:17px;font-weight:700;text-anchor:middle;dominant-baseline:middle}.leg{font-size:14px;color:var(--muted);display:flex;gap:8px 17px;flex-wrap:wrap}.leg span:before{content:"";display:inline-block;width:24px;vertical-align:middle;border-top:3px solid #8298a5;margin-right:6px}.leg .test:before{border-top:3px dashed var(--blue)}.leg .now:before{border-top:4px solid #d7651a}.small{font-size:14px;line-height:1.6}
+.tag{display:inline-block;color:var(--teal);font-weight:650;font-size:14px;padding:3px 9px;border-radius:6px;background:#e2f3ef}.bad{background:#ffede1;color:#994115}.eq{font-size:21px;font-weight:700;display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:13px 0}.eq span{padding:6px 10px;border-radius:7px;background:#eef3f5}.number{font-weight:700;font-size:24px;color:var(--ink)}.stats{display:grid;grid-template-columns:repeat(3,1fr);margin-top:16px;border-top:1px solid var(--bd);padding-top:12px}.stats small{display:block}.action{background:var(--teal);color:white}.outline{border-color:var(--bd);font-size:14px;padding:6px 9px}#testBox{flex:1}.results{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin-top:13px}.res{background:#e9f0f4;text-align:center;padding:9px 4px;font-weight:650;font-size:17px;border-radius:7px}.res small{display:block;font-size:13px;color:inherit}.win{color:#065d56;background:#d9f2eb}.loss{color:#a43d1a;background:#fbeae1}#explain{font-size:14px;margin-top:10px}.note{color:var(--ink);font-size:14px;padding:13px 16px;background:#e0ecee;border-radius:12px;margin-top:15px}footer{font-size:13px;color:var(--muted);margin-top:14px}
+@media(max-width:850px){.grid{grid-template-columns:1fr}.diagram{max-width:420px}.box{padding:15px}main{padding:18px 10px}.menu{padding:12px}.spacer{display:none}.timeline{gap:8px;padding:10px}.timeline output{font-size:14px}.number{font-size:21px}button,select{padding:6px 9px;font-size:14px}.eq{font-size:18px}.leg{font-size:13px}.stats small{font-size:13px}}
+.timeline button{white-space:nowrap;flex:none}.timeline input{width:auto;flex:1}
+</style>
+<main>
+<header><div class="pre">理想物理学习机　/　第 113 轮　 ·　离线实验</div>
+<h1>八枚拨片，能配合从未接触过的邻居吗？</h1>
+<p>实线进料，虚线留作考核。每件只经过相邻两枚拨片。每枚都选一次方向、推一次，没有领队。</p></header>
+<section class="menu">
+<label for="model">遇到错件</label>
+<select id="model"><option value="one">只翻末端拨片</option><option value="free">两端各有一半机会翻</option><option value="both">两端同时翻</option><option value="locked">锁死，谁都不翻</option><option value="broken">末端翻，H–A 条件反转</option></select>
+<span class="spacer"></span><div class="btns"><button id="reset">重来</button><button id="plus">推一件</button><button id="batch">推 16 件</button><button id="jump">到第 128 件</button></div></section>
+<div class="timeline"><output id="time"></output><input id="range" type="range" min="0" max="256" value="6" aria-label="训练件数"><button id="new">换一批</button></div>
+<div class="grid">
+<section class="box">
+<div class="head"><h2>立方体上的八个位置</h2><small id="seed"></small></div>
+<svg id="cube" class="diagram" viewBox="0 0 496 406" role="img" aria-label="训练与考核通道，圆内为节点字母与拨片状态"></svg>
+<div class="leg"><span>训练边</span><span class="test">考核边</span><span class="now">本件走向</span></div>
+<p class="small" style="margin-top:12px">圆内数字是本件结束后保留的状态。0 直推，1 换向。橙色箭头标明施力方向。每个位置都有两条训练边和一条考核边。</p>
+</section>
+<div class="right">
+<section class="box" aria-live="polite"><div class="head"><h2>本件如何通过</h2><span id="tag" class="tag"></span></div>
+<div id="eq" class="eq"></div>
+<p id="detail" class="small"></p>
+<div class="stats"><div><small>累计推动</small><span class="number" id="push"></span></div><div><small>累计翻挡</small><span class="number" id="writes"></span></div><div><small>实线已配合</small><span class="number" id="fit"></span></div></div></section>
+<section class="box" id="testBox" aria-live="polite"><div class="head"><h2>撤下训练件，换新搭档</h2><span class="tag" id="score">未试推</span></div>
+<p class="small" style="margin:8px 0 12px">四条虚线各推正、反两件。出口阻力相同，没有纠错回弹。可在副本中改动记忆做对照。</p>
+<div class="flex"><button class="action" id="test">试推 8 件</button><button class="outline" id="global">全翻后试推</button><button class="outline" id="injure">只翻 A 后试推</button></div>
+<div id="results" class="results"></div><p id="explain"></p></section>
+</div>
+</div>
+<div class="note" id="note"></div>
+<footer>外部观察者显示状态与验收结果。机器看不到全局得分、时间轴、隐藏方向或考核答案。切换接法会从同一起点按相同来料重新演算。考核副本不改变原轨迹。页面呈现单条示例，完整概率见研究报告。</footer>
+</main>
+<script>
+const $=s=>document.getElementById(s), bit=(s,i)=>(s>>>i)&1, rel=(s,i,j)=>bit(s,i)^bit(s,j), nameOf=i=>'ABCDEFGH'[i];
+const ring=Array.from({length:8},(_,i)=>[i,(i+1)%8]), unseen=[[0,3],[2,5],[4,7],[6,1]];
+let seed=113,theta=86,mode='one',n=6,which=-1,info=null;
+const pt=[[60,141],[314,141],[314,363],[60,363],[182,264],[436,264],[436,42],[182,42]];
+function simulate(count,kind,random,world){
+ let s=0,writes=0,last=null;
+ for(let t=1;t<=count;t++){
+  random=(Math.imul(1664525,random)+1013904223)>>>0;
+  let e=random>>>28, i=e>>>1,j=(i+1)%8;
+  if(e%2)[i,j]=[j,i];
+  let x=(random>>>27)&1,before=s,mid=x^bit(s,i),y=mid^bit(s,j);
+  let bad=y^x^rel(world,i,j)^Number(kind==='broken'&&e>=14);
+  if(bad&&kind==='free'){
+   if((random>>>26)&1){s^=1<<j;writes++}
+   if((random>>>25)&1){s^=1<<i;writes++}
+  }else if(bad&&kind!=='locked'){s^=1<<j;writes++;if(kind==='both'){s^=1<<i;writes++}}
+  last={t,i,j,x,before,mid,y,bad,s};
+ }
+ let fit=ring.filter(([i,j])=>rel(s^world,i,j)===Number(kind==='broken'&&i===7)).length;
+ return {s,writes,last,fit};
+}
+function art(s,last){
+ let svg='<defs><marker id="arr" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="14" refX="14" refY="7" orient="auto"><path d="M0 0 L15 7 L0 14 Z" fill="#d7651a"/></marker></defs>';
+ function ln(i,j,col,w,dash='',short=0){
+  let [x,y]=pt[i],[u,v]=pt[j],r=Math.hypot(u-x,v-y),p=short/r;
+  return '<line x1="'+(x+(u-x)*p)+'" y1="'+(y+(v-y)*p)+'" x2="'+(u+(x-u)*p)+'" y2="'+(v+(y-v)*p)+'" stroke="'+col+'" stroke-width="'+w+'" stroke-linecap="round" stroke-dasharray="'+dash+'" '+(short?'marker-end="url(#arr)"':'')+'/>';
+ }
+ for(let [i,j] of ring)svg+=ln(i,j,mode==='broken'&&i===7?'#ad3552':'#8298a5',4);
+ for(let [i,j] of unseen)svg+=ln(i,j,'white',8)+ln(i,j,'#3156a4',3,'7 8');
+ if(last)svg+=ln(last.i,last.j,'white',12,'',37).replace('marker-end="url(#arr)"','')+ln(last.i,last.j,'#d7651a',6,'',37);
+ pt.forEach(([x,y],i)=>{
+  let v=bit(s,i),color=v?'#09675f':'#e3edf0',ink=v?'white':'#173948';
+  let changed=last&&bit(last.before^s,i);
+  svg+='<g transform="translate('+x+','+y+')">'+(changed?'<circle r="34" fill="none" stroke="#d7651a" stroke-width="3"/>':'')+'<circle r="28" fill="'+color+'" stroke="#476870" stroke-width="1.7"/><text y="1" fill="'+ink+'">'+nameOf(i)+' '+v+'</text></g>';
+ });
+ return svg;
+}
+function preview(){
+ let z=which<0?null:info.s^which;
+ let wins=0;
+ $('results').innerHTML=unseen.map(([i,j])=>{
+  const ok=z!==null&&rel(z,i,j)===rel(theta,i,j); if(ok)wins++;
+  return '<div class="res '+(z===null?'':ok?'win':'loss')+'">'+nameOf(i)+'–'+nameOf(j)+'<small>'+(z===null?'待试推':ok?'✓ 2 / 2':'× 0 / 2')+'</small></div>';
+ }).join('');
+ $('score').textContent=z===null?'未试推':2*wins+' / 8 合格';
+ $('explain').textContent=which<0?'可随时检验当前经验。实线已配合的数量由研究者计算，不接回拨片。':which===255?'八枚同时翻转，每条通路都恰好反向两次，考核成绩保持原样。':which===1?'A 翻转只会反转 A–D 的结果，其他三组不受影响。':'按当前状态实际试推，每件经过两枚拨片，共有 16 次推送。';
+}
+function render(){
+ n=Number($('range').value); mode=$('model').value;
+ info=simulate(n,mode,seed,theta);
+ $('time').textContent='已推 '+n+' / 256 件';$('seed').textContent='来料种子 '+seed;
+ $('cube').innerHTML=art(info.s,info.last);
+ $('push').textContent=n*2;$('writes').textContent=info.writes;$('fit').textContent=info.fit+' / 8';
+ let a=info.last;
+ $('tag').textContent=!a?'待机':a.bad?'受阻':'通过'; $('tag').className='tag'+(a&&a.bad?' bad':'');
+ $('eq').innerHTML=!a?'八枚都从 0 出发':'<span>来料 '+a.x+'</span> → <span>'+nameOf(a.i)+' 推 '+a.mid+'</span> → <span>'+nameOf(a.j)+' 推 '+a.y+'</span>';
+ $('detail').textContent=!a?'没有预存正确配合。按“推一件”开始。':!a.bad?'工件顺利通过。两枚拨片都保持原位。':mode==='locked'?'工件受阻，拨片被锁住，经验没有留下。':mode==='both'?'两枚同时翻转，这一对的相对方向没有改变。':nameOf(a.j)+' 受到反力，由 '+bit(a.before,a.j)+' 翻到 '+bit(a.s,a.j)+'。这次改动从下一件才生效。';
+ $('plus').disabled=$('batch').disabled=n===256;
+ $('note').textContent=mode==='both'?'两端一起翻时，已有的不一致只会被搬到别处。单次考核碰巧全对，仍可能在下一次接触后失去配合。':mode==='locked'?'固定拨片保留了推动和选向能力，但不能从错件获得可复用的状态。':mode==='broken'?'H–A 的要求反过来，环上出现矛盾。始终至少有一条实线不合，四条虚线仍按原任务验收。':info.fit===8?'所有实线都能配合，此后每次读写仍各推一次，拨片不再翻转。试试只翻 A 和全部翻转。':'没有程序按得分指挥拨片。每次只有一对受到接触，局部的修正也可能暂时破坏另一处配合。';
+ if(mode==='free'){
+   if(a&&a.bad){
+    const changed=[a.i,a.j].filter(i=>bit(a.s^a.before,i)).map(nameOf);
+    $('detail').textContent=changed.length===0?'两端都没有越过卡点，保持原位。':changed.length===2?'两端都越过了卡点，相对方向未变。':changed[0]+' 单独越过了卡点，这一对的配合被修正。';
+   }
+   $('note').textContent='两端受到同一次反力，各自有一半机会越过卡点。没有指定哪端负责学习。只有一端翻转时，这一对的相对方向才会改变。';
+ }
+ which=-1;preview();
+}
+function go(t){$('range').value=Math.min(256,t);render()}
+$('plus').onclick=()=>go(n+1);$('batch').onclick=()=>go(n+16);$('jump').onclick=()=>go(128);$('reset').onclick=()=>go(0);
+$('range').oninput=$('model').onchange=render;
+$('new').onclick=()=>{seed=seed%999+1;theta=(Math.imul(73,theta)+37)&255;render()};
+for(let [k,v] of [['test',0],['global',255],['injure',1]])$(k).onclick=()=>{which=v;preview()};
+render();
+</script></html>
